@@ -1,174 +1,89 @@
 # PathAI — AI-Powered Personalized Academic and Career Pathway Recommendation System
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Project-In%20Progress-E0A12F?style=flat-square" alt="Project in progress" />
-</p>
+PathAI connects a student's curriculum with industry requirements and produces a feasible learning pathway under a specified study-time budget. This is a semester-project prototype, not a hiring or employability prediction tool.
 
-PathAI is a student project prototype that helps learners connect their current academic background and skills to a target career. It compares a student profile with role requirements, identifies skill gaps, and proposes an ordered learning pathway.
+## What it does
 
-## 🚀 Project status
+- Upload text-based syllabus and job-description PDFs or paste text.
+- Extract candidate skills using exact aliases and the pretrained all-MiniLM-L6-v2 Sentence Transformer with cosine similarity.
+- Show supporting passages and require the student to review and correct the candidates.
+- Keep curriculum coverage separate from self-reported existing skills.
+- Compute curriculum and personal gaps, find prerequisite-valid pathways, and compare five career roles.
+- Search feasible subsets of missing skills to maximize the number of target skills scheduled, then the number of prerequisite skills scheduled, then minimize hours.
+- Export a JSON report or print a PDF from the browser.
+- Load a synthetic sample scenario for demonstration.
 
-### 🟢 Implemented so far
-- FastAPI backend with `GET /`, `GET /health`, and `POST /analyze` endpoints.
-- Semantic skill matching for free-text profile descriptions using the pretrained Sentence Transformers model `all-MiniLM-L6-v2`.
-- Cosine-similarity scoring through scikit-learn.
-- JSON knowledge base covering academic subjects, skills, aliases, career roles, and prerequisites.
-- Skill-gap analysis, prerequisite-aware learning path ordering, and an indicative readiness percentage.
-- React + Vite frontend with responsive CSS styling.
-- Student profile form for selecting subjects, existing skills, optional profile text, and a target role.
-- Results view for the pathway, skill gaps, readiness indicator, and skills detected from profile text.
-- Vite development proxy configured to forward `/api/*` requests to the FastAPI backend.
+## Run locally (Windows / VS Code)
 
-### 🟡 Still to do
-- Run and verify the full frontend-to-backend workflow on the development machine.
-- Expand automated tests and validate API response edge cases.
-- Improve and evaluate semantic-matching thresholds with representative examples.
-- Optionally add persistent profiles, richer learning resources, and deployment configuration.
-
-This is an in-progress prototype. The readiness percentage is an indicative match against the project's configured role requirements; it is not a prediction or guarantee of employability.
-
-## 🧰 Technology stack
-
-### 🐍 Backend
-- Python
-- FastAPI and Pydantic
-- Sentence Transformers — `all-MiniLM-L6-v2`
-- scikit-learn cosine similarity
-- JSON-based skill and career knowledge base
-- pytest
-
-### 🎨 Frontend
-- React
-- Vite
-- Lucide React icons
-- Custom responsive CSS
-- npm
-
-## 📁 Project structure
-
-```text
-PathAi/
-├── app/
-│   ├── main.py
-│   ├── data/
-│   │   └── knowledge_base.json
-│   └── services/
-│       ├── pathway.py
-│       └── semantic_matcher.py
-├── frontend/
-│   ├── index.html
-│   ├── package.json
-│   ├── package-lock.json
-│   ├── vite.config.js
-│   ├── src/
-│   │   ├── App.jsx
-│   │   ├── index.css
-│   │   └── main.jsx
-│   └── README.md
-├── tests/
-│   ├── test_pathway.py
-│   └── test_semantic_matcher.py
-├── requirements.txt
-├── .gitignore
-└── README.md
-```
-
-## ✅ Prerequisites
-
-- Python 3.10+ recommended for the backend.
-- Node.js and npm compatible with the installed Vite version.
-- Internet access on the first backend run so the pretrained sentence-transformer model can be downloaded.
-
-## ⚙️ Run the project locally (Windows / VS Code)
-
-Run the backend and frontend in **two separate terminals**.
-
-### 1. Install backend dependencies
-
-From the repository root (the directory containing `app`, `frontend`, and `requirements.txt`):
+Use Python 3.11 and Node.js 22.12+ (Node 22 LTS). From the project root:
 
 ```powershell
-python -m pip install -r requirements.txt
+git pull origin main
+py -3.11 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m uvicorn app.main:app --reload
 ```
 
-### 2. Start the FastAPI backend
-
-In the first terminal, still at the repository root:
-
-```powershell
-python -m uvicorn app.main:app --reload
-```
-
-Wait for Uvicorn to report that the application has started. Useful URLs:
-
-- API health check: http://127.0.0.1:8000/health
-- Interactive API documentation: http://127.0.0.1:8000/docs
-- Root endpoint: http://127.0.0.1:8000/
-
-Keep this terminal open while using the frontend.
-
-### 3. Install and start the frontend
-
-Open a second terminal from the repository root:
+In another terminal:
 
 ```powershell
 cd frontend
-npm install
+npm ci
 npm run dev
 ```
 
-Open the local URL printed by Vite, commonly http://localhost:5173.
+Open http://localhost:5173. API docs: http://127.0.0.1:8000/docs. Health: http://127.0.0.1:8000/health. The model downloads on the first semantic request locally; if unavailable, the UI explicitly reports alias-only mode.
 
-The Vite configuration proxies frontend requests from `/api` to `http://127.0.0.1:8000`. Keep the backend running for profile analysis to work. If the frontend reports a network/API error, first confirm that the backend's `/health` URL responds successfully.
-
-### 4. Create a production frontend build
-
-From the `frontend` directory:
+## Test
 
 ```powershell
+.\.venv\Scripts\python.exe -m pytest -q
+cd frontend
+npm ci
 npm run build
-npm run preview
 ```
 
-## 🔌 API example
+The API regression tests mock semantic matching and exercise PDF extraction, alias extraction, planning and validation. They do not establish real model accuracy.
 
-The frontend sends a request to `POST /analyze`. You can also try the endpoint directly in Swagger at http://127.0.0.1:8000/docs.
+## Production: one Docker service
 
-Example request body:
+The root Dockerfile builds React and serves its compiled assets using FastAPI. It installs CPU PyTorch and downloads the model during the image build.
 
-```json
-{
-  "subjects": ["Programming", "Statistics", "Mathematics"],
-  "skills": ["Python", "Git"],
-  "profile_text": "I have written Python programs and enjoy analyzing data. I want to learn how machine learning models work.",
-  "target_role": "Machine Learning Engineer"
-}
+With Docker installed, from the repository root:
+
+```sh
+docker build -t pathai .
+docker run --rm -p 8000:10000 pathai
 ```
 
-The API response includes the target role, skills detected from free text, semantic matches, and a `pathway_analysis` containing the pathway analysis results.
+Open http://localhost:8000. No second frontend server is needed.
 
-Available target roles are defined in `app/data/knowledge_base.json`; the frontend currently presents these options:
-- Machine Learning Engineer
-- Data Scientist
-- Computer Vision Engineer
-- NLP Engineer
-- Backend Developer
+### Deploy to Render
 
-## 🧪 Run backend tests
+1. Sign into https://dashboard.render.com and connect GitHub.
+2. New > Web Service > select Anirudh07k/PathAi.
+3. Select branch main and runtime Docker; leave Root Directory blank and Dockerfile Path as ./Dockerfile.
+4. Choose an instance with sufficient memory for PyTorch and the model (2 GB or more recommended for testing; actual memory usage must be measured). Free instances may run out of memory.
+5. Leave Docker Command blank, set health check path /health, and deploy. The Docker command listens on the platform's PORT.
+6. Open the assigned onrender.com URL. Check /health, load the sample scenario, extract skills (check that mode is AI + alias matching), review skills, optimize and export the report.
 
-From the repository root:
+Render setup reference: https://render.com/docs/docker and https://render.com/docs/web-services.
 
-```powershell
-python -m pytest
-```
+No API keys or database are required. The app does not persist uploaded documents; use non-sensitive test documents. A public demo has no authentication or rate limiting and is not intended for unrestricted production traffic.
 
-## 📝 Notes and limitations
+## API
 
-- The semantic model suggests skills from free-text descriptions. The structured knowledge base remains the source of truth for configured career requirements and prerequisites.
-- Semantic matches and the threshold should be tested and tuned against representative student profiles.
-- Readiness results depend on the roles and skills configured in the knowledge base and should be treated as guidance only.
-- Do not commit `node_modules`, Python virtual environments, model caches, or secrets. The frontend dependency manifests (`package.json` and `package-lock.json`) should be committed so dependencies can be installed with `npm install`.
+- GET /health (also /api/health)
+- POST /api/extract-pdf: multipart file (10 MB, 100 pages, text-based PDF)
+- POST /api/extract-skills: JSON syllabus and job_description (30,000 chars each)
+- POST /api/plan: JSON confirmed curriculum_skills, required_skills, known_skills, days and hours_per_day
+
+Legacy /analyze and unprefixed routes remain available.
+
+## Evaluation and limitations
+
+Use actual university syllabus excerpts and real job descriptions, with manually annotated supported skills. Report precision, recall, and F1 for alias-only and hybrid extraction, and validate that each scheduled prerequisite precedes its dependent skill and total estimated hours never exceed the budget. The estimates in optimizer.py are illustrative, not measured student learning times. The knowledge base covers 17 skills and five predefined career roles; unsupported skills are outside the current scope. Scanned PDFs need OCR elsewhere. Semantic similarity is not a probability or proof of mastery. The sample data in examples/demo.json is synthetic. No real student study or semantic accuracy claim is made.
+
+## Stack
+
+React, Vite, FastAPI, Pydantic, PyMuPDF, Sentence Transformers, scikit-learn, Python standard-library combinatorial search, JSON knowledge base, pytest, Docker.
