@@ -4,6 +4,9 @@ PathAI connects a student's curriculum with industry requirements and produces a
 
 ## What it does
 
+- Each of the 81 skills has a curated learning guide: study topics, learning links, a hands-on exercise, practical application and portfolio evidence. Scheduled and deferred skills include guides in the API/JSON report.
+- Each of the 22 curated career templates has a suggested portfolio project. The capstone is not included in estimated skill-study hours. External resources may change or require sign-in; links are curated, not AI-generated or individually availability-verified.
+
 - Career goal mode: choose a career, enter existing skills or describe projects for AI-assisted matching, and generate a pathway without documents.
 - Industry sample analysis: paste up to ten job descriptions, separated by a line containing three hyphens. Count supported skill mentions per distinct posting. Results are user-provided sample evidence, not live or representative labour-market data.
 

@@ -43,8 +43,8 @@ SKILL_DATABASE = {s["name"]: s["description"] for s in SKILLS}
 @app.get("/api/catalog")
 @app.get("/catalog")
 def catalog():
-    return {"skills": [{"name": s["name"], "category": s["category"], "hours": s["hours"], "description": s["description"]} for s in SKILLS],
-            "roles": [{"name": name, "skills": info["skills"]} for name, info in ROLES.items()]}
+    return {"skills": [{"name": s["name"], "category": s["category"], "hours": s["hours"], "description": s["description"], "learning": s["learning"]} for s in SKILLS],
+            "roles": [{"name": name, "skills": info["skills"], "project": info["project"]} for name, info in ROLES.items()]}
 
 
 @app.get("/")
@@ -191,9 +191,13 @@ def generate_plan(data: PlanningRequest):
     if a or b or c or not required:
         raise HTTPException(400, "Confirm recognized skills before planning")
     budget = data.days * data.hours_per_day
+    pathway = plan(required, known, budget)
+    learning = {s["name"]: s["learning"] for s in SKILLS}
+    pathway["scheduled"] = [{**step, "learning": learning[step["skill"]]} for step in pathway["scheduled"]]
+    pathway["deferred_learning"] = [{"skill": skill, "learning": learning[skill]} for skill in pathway["deferred"]]
     return {"curriculum_gaps": sorted(set(required) - set(curriculum)),
             "personal_gaps": sorted(set(required) - set(known)),
-            "plan": plan(required, known, budget),
+            "plan": pathway,
             **compare_roles(known, budget)}
 
 

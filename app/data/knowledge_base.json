@@ -9,7 +9,26 @@
       "prerequisites": [],
       "hours": 20,
       "category": "Foundations",
-      "description": "Python programming, writing scripts and software"
+      "description": "Python programming, writing scripts and software",
+      "learning": {
+        "resources": [
+          {
+            "title": "Python official tutorial",
+            "url": "https://docs.python.org/3/tutorial/"
+          }
+        ],
+        "topics": [
+          "Variables",
+          "loops",
+          "functions",
+          "collections",
+          "exceptions",
+          "files"
+        ],
+        "practice": "Write a CSV expense tracker with input validation.",
+        "application": "Automate repetitive data-processing tasks or build API services.",
+        "deliverable": "Runnable script, sample input and README."
+      }
     },
     {
       "name": "Programming Fundamentals",
@@ -21,7 +40,25 @@
       "prerequisites": [],
       "hours": 12,
       "category": "Foundations",
-      "description": "programming logic, variables, loops and coding basics"
+      "description": "programming logic, variables, loops and coding basics",
+      "learning": {
+        "resources": [
+          {
+            "title": "CS50x",
+            "url": "https://cs50.harvard.edu/x/"
+          }
+        ],
+        "topics": [
+          "Variables",
+          "conditionals",
+          "loops",
+          "functions",
+          "debugging"
+        ],
+        "practice": "Build a command-line marks calculator and test boundary cases.",
+        "application": "Translate a real problem into small, testable functions.",
+        "deliverable": "Source code and five test cases."
+      }
     },
     {
       "name": "Data Structures",
@@ -35,7 +72,25 @@
       ],
       "hours": 30,
       "category": "Foundations",
-      "description": "data structures, algorithms, lists, trees and hash maps"
+      "description": "data structures, algorithms, lists, trees and hash maps",
+      "learning": {
+        "resources": [
+          {
+            "title": "OpenDSA",
+            "url": "https://opendsa-server.cs.vt.edu/"
+          }
+        ],
+        "topics": [
+          "Arrays",
+          "stacks",
+          "queues",
+          "hash maps",
+          "trees"
+        ],
+        "practice": "Implement a queue and a dictionary-based contact lookup.",
+        "application": "Choose efficient structures for search, caching and task queues.",
+        "deliverable": "Implementations and complexity notes."
+      }
     },
     {
       "name": "Git",
@@ -48,7 +103,25 @@
       ],
       "hours": 8,
       "category": "Foundations",
-      "description": "Git version control, commits, branches and source control"
+      "description": "Git version control, commits, branches and source control",
+      "learning": {
+        "resources": [
+          {
+            "title": "Pro Git book",
+            "url": "https://git-scm.com/book/en/v2"
+          }
+        ],
+        "topics": [
+          "Commits",
+          "branches",
+          "merges",
+          "remotes",
+          "conflict resolution"
+        ],
+        "practice": "Create a repository, branch, merge a change and resolve a conflict.",
+        "application": "Collaborate on software and maintain version history.",
+        "deliverable": "Repository with meaningful commits and branches."
+      }
     },
     {
       "name": "SQL",
@@ -59,7 +132,25 @@
       "prerequisites": [],
       "hours": 20,
       "category": "Data & analytics",
-      "description": "SQL queries and relational database management"
+      "description": "SQL queries and relational database management",
+      "learning": {
+        "resources": [
+          {
+            "title": "PostgreSQL tutorial",
+            "url": "https://www.postgresql.org/docs/current/tutorial.html"
+          }
+        ],
+        "topics": [
+          "SELECT",
+          "filtering",
+          "JOIN",
+          "GROUP BY",
+          "subqueries"
+        ],
+        "practice": "Create student and course tables; answer five queries.",
+        "application": "Query relational data for dashboards and applications.",
+        "deliverable": "Schema, sample data and SQL query file."
+      }
     },
     {
       "name": "NumPy",
@@ -72,7 +163,24 @@
       ],
       "hours": 10,
       "category": "Data & analytics",
-      "description": "numerical computing, arrays and vectorized operations in Python"
+      "description": "numerical computing, arrays and vectorized operations in Python",
+      "learning": {
+        "resources": [
+          {
+            "title": "NumPy beginner guide",
+            "url": "https://numpy.org/doc/stable/user/absolute_beginners.html"
+          }
+        ],
+        "topics": [
+          "Arrays",
+          "indexing",
+          "broadcasting",
+          "vectorization"
+        ],
+        "practice": "Calculate summary statistics for a matrix without Python loops.",
+        "application": "Process numerical data for analytics and ML pipelines.",
+        "deliverable": "Notebook comparing vectorized and loop implementations."
+      }
     },
     {
       "name": "Pandas",
@@ -86,7 +194,25 @@
       ],
       "hours": 15,
       "category": "Data & analytics",
-      "description": "data manipulation, tabular datasets and data analysis in Python"
+      "description": "data manipulation, tabular datasets and data analysis in Python",
+      "learning": {
+        "resources": [
+          {
+            "title": "Pandas getting started",
+            "url": "https://pandas.pydata.org/docs/getting_started/index.html"
+          }
+        ],
+        "topics": [
+          "DataFrames",
+          "filtering",
+          "joins",
+          "groupby",
+          "missing values"
+        ],
+        "practice": "Clean and summarize a small public CSV dataset.",
+        "application": "Prepare tabular datasets for reports and models.",
+        "deliverable": "Notebook and cleaned CSV."
+      }
     },
     {
       "name": "Statistics",
@@ -99,7 +225,25 @@
       ],
       "hours": 20,
       "category": "Foundations",
-      "description": "statistical analysis, distributions and descriptive statistics"
+      "description": "statistical analysis, distributions and descriptive statistics",
+      "learning": {
+        "resources": [
+          {
+            "title": "OpenStax introductory statistics",
+            "url": "https://openstax.org/details/books/introductory-statistics-2e"
+          }
+        ],
+        "topics": [
+          "Mean",
+          "variance",
+          "distributions",
+          "sampling",
+          "confidence intervals"
+        ],
+        "practice": "Compare two sample datasets and explain uncertainty.",
+        "application": "Interpret data and evaluate experimental outcomes.",
+        "deliverable": "Short analysis report with plots and assumptions."
+      }
     },
     {
       "name": "Probability",
@@ -112,7 +256,24 @@
       ],
       "hours": 15,
       "category": "Foundations",
-      "description": "probability theory and probabilistic reasoning"
+      "description": "probability theory and probabilistic reasoning",
+      "learning": {
+        "resources": [
+          {
+            "title": "Khan Academy statistics and probability",
+            "url": "https://www.khanacademy.org/math/statistics-probability"
+          }
+        ],
+        "topics": [
+          "Events",
+          "conditional probability",
+          "Bayes rule",
+          "random variables"
+        ],
+        "practice": "Simulate coin tosses and compare observed and expected probabilities.",
+        "application": "Reason about uncertainty and probabilistic predictions.",
+        "deliverable": "Simulation notebook with explanation."
+      }
     },
     {
       "name": "Mathematics",
@@ -123,7 +284,24 @@
       "prerequisites": [],
       "hours": 25,
       "category": "Foundations",
-      "description": "mathematical foundations, algebra and calculus"
+      "description": "mathematical foundations, algebra and calculus",
+      "learning": {
+        "resources": [
+          {
+            "title": "Khan Academy math",
+            "url": "https://www.khanacademy.org/math"
+          }
+        ],
+        "topics": [
+          "Algebra",
+          "vectors",
+          "matrices",
+          "derivatives"
+        ],
+        "practice": "Implement a matrix multiplication and visualize a simple linear function.",
+        "application": "Understand numerical models and optimization.",
+        "deliverable": "Worked examples and notebook."
+      }
     },
     {
       "name": "Machine Learning",
@@ -140,7 +318,24 @@
       ],
       "hours": 60,
       "category": "AI & machine learning",
-      "description": "machine learning algorithms, predictive models and model evaluation"
+      "description": "machine learning algorithms, predictive models and model evaluation",
+      "learning": {
+        "resources": [
+          {
+            "title": "Google ML Crash Course",
+            "url": "https://developers.google.com/machine-learning/crash-course"
+          }
+        ],
+        "topics": [
+          "Regression",
+          "classification",
+          "train/test split",
+          "overfitting"
+        ],
+        "practice": "Train a baseline classifier on a public dataset and compare test results.",
+        "application": "Build predictive systems with a measurable baseline.",
+        "deliverable": "Notebook, metrics and limitations."
+      }
     },
     {
       "name": "Deep Learning",
@@ -153,7 +348,25 @@
       ],
       "hours": 60,
       "category": "AI & machine learning",
-      "description": "deep neural networks and deep learning methods"
+      "description": "deep neural networks and deep learning methods",
+      "learning": {
+        "resources": [
+          {
+            "title": "Dive into Deep Learning",
+            "url": "https://d2l.ai/"
+          }
+        ],
+        "topics": [
+          "Neurons",
+          "layers",
+          "loss",
+          "backpropagation",
+          "regularization"
+        ],
+        "practice": "Train a small neural network on a benchmark dataset.",
+        "application": "Model complex patterns in images and text.",
+        "deliverable": "Training notebook and validation curves."
+      }
     },
     {
       "name": "Computer Vision",
@@ -168,7 +381,24 @@
       ],
       "hours": 40,
       "category": "AI & machine learning",
-      "description": "image processing and computer vision systems"
+      "description": "image processing and computer vision systems",
+      "learning": {
+        "resources": [
+          {
+            "title": "OpenCV tutorials",
+            "url": "https://docs.opencv.org/4.x/d9/df8/tutorial_root.html"
+          }
+        ],
+        "topics": [
+          "Pixels",
+          "filtering",
+          "image features",
+          "classification"
+        ],
+        "practice": "Detect edges and contours in sample images.",
+        "application": "Automate visual inspection or image analysis.",
+        "deliverable": "Image-processing demo and sample results."
+      }
     },
     {
       "name": "Natural Language Processing",
@@ -183,7 +413,24 @@
       ],
       "hours": 40,
       "category": "AI & machine learning",
-      "description": "text analysis and natural language processing"
+      "description": "text analysis and natural language processing",
+      "learning": {
+        "resources": [
+          {
+            "title": "Hugging Face LLM course",
+            "url": "https://huggingface.co/learn/llm-course/"
+          }
+        ],
+        "topics": [
+          "Tokenization",
+          "embeddings",
+          "text classification",
+          "evaluation"
+        ],
+        "practice": "Classify short public text samples and inspect errors.",
+        "application": "Analyze documents, search text and categorize feedback.",
+        "deliverable": "Notebook with predictions and error examples."
+      }
     },
     {
       "name": "Data Visualization",
@@ -196,7 +443,25 @@
       ],
       "hours": 15,
       "category": "Data & analytics",
-      "description": "charts, plots and visual presentation of data"
+      "description": "charts, plots and visual presentation of data",
+      "learning": {
+        "resources": [
+          {
+            "title": "Matplotlib tutorials",
+            "url": "https://matplotlib.org/stable/tutorials/index.html"
+          }
+        ],
+        "topics": [
+          "Bar",
+          "line",
+          "scatter plots",
+          "labels",
+          "visual encoding"
+        ],
+        "practice": "Create three charts from a public dataset and explain findings.",
+        "application": "Communicate trends and comparisons in reports.",
+        "deliverable": "Charts and concise interpretation."
+      }
     },
     {
       "name": "Docker",
@@ -207,7 +472,25 @@
       "prerequisites": [],
       "hours": 12,
       "category": "Cloud & development",
-      "description": "Docker containers and application containerization"
+      "description": "Docker containers and application containerization",
+      "learning": {
+        "resources": [
+          {
+            "title": "Docker get started",
+            "url": "https://docs.docker.com/get-started/"
+          }
+        ],
+        "topics": [
+          "Images",
+          "containers",
+          "Dockerfile",
+          "ports",
+          "volumes"
+        ],
+        "practice": "Containerize a small web service and run it locally.",
+        "application": "Package applications for repeatable deployment.",
+        "deliverable": "Dockerfile and run instructions."
+      }
     },
     {
       "name": "APIs",
@@ -224,7 +507,24 @@
       ],
       "hours": 20,
       "category": "Cloud & development",
-      "description": "API development, REST endpoints and API integration"
+      "description": "API development, REST endpoints and API integration",
+      "learning": {
+        "resources": [
+          {
+            "title": "MDN HTTP overview",
+            "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP"
+          }
+        ],
+        "topics": [
+          "HTTP methods",
+          "JSON",
+          "status codes",
+          "authentication concepts"
+        ],
+        "practice": "Build or call a public test API and handle errors.",
+        "application": "Connect frontends and backend services.",
+        "deliverable": "API examples and request/response tests."
+      }
     },
     {
       "name": "Java",
@@ -237,7 +537,24 @@
       "prerequisites": [
         "Programming Fundamentals"
       ],
-      "description": "Java language, classes and object-oriented application development"
+      "description": "Java language, classes and object-oriented application development",
+      "learning": {
+        "resources": [
+          {
+            "title": "Dev.java learn",
+            "url": "https://dev.java/learn/"
+          }
+        ],
+        "topics": [
+          "Types",
+          "classes",
+          "collections",
+          "exceptions"
+        ],
+        "practice": "Build a command-line library manager.",
+        "application": "Develop maintainable Java applications and services.",
+        "deliverable": "Java project and tests."
+      }
     },
     {
       "name": "C++",
@@ -250,7 +567,25 @@
       "prerequisites": [
         "Programming Fundamentals"
       ],
-      "description": "C++ programming, pointers and standard library"
+      "description": "C++ programming, pointers and standard library",
+      "learning": {
+        "resources": [
+          {
+            "title": "LearnCpp",
+            "url": "https://www.learncpp.com/"
+          }
+        ],
+        "topics": [
+          "Types",
+          "references",
+          "RAII",
+          "STL",
+          "classes"
+        ],
+        "practice": "Build a command-line inventory application using STL containers.",
+        "application": "Write efficient native software and solve algorithmic problems.",
+        "deliverable": "C++ source, build instructions and tests."
+      }
     },
     {
       "name": "C Programming",
@@ -263,7 +598,24 @@
       "prerequisites": [
         "Programming Fundamentals"
       ],
-      "description": "C language, memory, pointers and procedural programming"
+      "description": "C language, memory, pointers and procedural programming",
+      "learning": {
+        "resources": [
+          {
+            "title": "CS50x",
+            "url": "https://cs50.harvard.edu/x/"
+          }
+        ],
+        "topics": [
+          "Arrays",
+          "pointers",
+          "strings",
+          "memory allocation"
+        ],
+        "practice": "Build a text-file word counter and check memory handling.",
+        "application": "Develop systems-level utilities and embedded foundations.",
+        "deliverable": "C source and test inputs."
+      }
     },
     {
       "name": "Object-Oriented Programming",
@@ -276,7 +628,25 @@
       "prerequisites": [
         "Programming Fundamentals"
       ],
-      "description": "Classes, objects, inheritance and polymorphism"
+      "description": "Classes, objects, inheritance and polymorphism",
+      "learning": {
+        "resources": [
+          {
+            "title": "Python classes tutorial",
+            "url": "https://docs.python.org/3/tutorial/classes.html"
+          }
+        ],
+        "topics": [
+          "Classes",
+          "objects",
+          "encapsulation",
+          "inheritance",
+          "composition"
+        ],
+        "practice": "Model a library using classes and write unit tests.",
+        "application": "Organize application logic into reusable components.",
+        "deliverable": "Class diagram and working code."
+      }
     },
     {
       "name": "Algorithms",
@@ -289,7 +659,24 @@
       "prerequisites": [
         "Data Structures"
       ],
-      "description": "Sorting, searching, graph algorithms and complexity"
+      "description": "Sorting, searching, graph algorithms and complexity",
+      "learning": {
+        "resources": [
+          {
+            "title": "OpenDSA",
+            "url": "https://opendsa-server.cs.vt.edu/"
+          }
+        ],
+        "topics": [
+          "Sorting",
+          "searching",
+          "graph traversal",
+          "complexity"
+        ],
+        "practice": "Compare two sorting methods on increasing input sizes.",
+        "application": "Choose scalable methods for processing data.",
+        "deliverable": "Implementations and runtime comparison."
+      }
     },
     {
       "name": "Operating Systems",
@@ -302,7 +689,24 @@
       "prerequisites": [
         "Programming Fundamentals"
       ],
-      "description": "Processes, threads, scheduling and virtual memory"
+      "description": "Processes, threads, scheduling and virtual memory",
+      "learning": {
+        "resources": [
+          {
+            "title": "Operating Systems: Three Easy Pieces",
+            "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/"
+          }
+        ],
+        "topics": [
+          "Processes",
+          "threads",
+          "scheduling",
+          "virtual memory"
+        ],
+        "practice": "Compare simple scheduling algorithms in a simulator.",
+        "application": "Understand system performance and concurrency.",
+        "deliverable": "Simulation and scheduling analysis."
+      }
     },
     {
       "name": "Linux",
@@ -316,7 +720,24 @@
       "prerequisites": [
         "Operating Systems"
       ],
-      "description": "Linux shell, permissions and system administration"
+      "description": "Linux shell, permissions and system administration",
+      "learning": {
+        "resources": [
+          {
+            "title": "Ubuntu command line tutorial",
+            "url": "https://ubuntu.com/tutorials/command-line-for-beginners"
+          }
+        ],
+        "topics": [
+          "Filesystem",
+          "shell commands",
+          "permissions",
+          "processes"
+        ],
+        "practice": "Create a local directory backup and inspect process usage.",
+        "application": "Operate development servers and automate maintenance.",
+        "deliverable": "Command log and reproducible instructions."
+      }
     },
     {
       "name": "Computer Networks",
@@ -328,7 +749,24 @@
         "computer networking"
       ],
       "prerequisites": [],
-      "description": "Network protocols, addressing, routing and communication"
+      "description": "Network protocols, addressing, routing and communication",
+      "learning": {
+        "resources": [
+          {
+            "title": "Cisco Skills for All",
+            "url": "https://skillsforall.com/"
+          }
+        ],
+        "topics": [
+          "IP addressing",
+          "DNS",
+          "TCP/UDP",
+          "HTTP"
+        ],
+        "practice": "Draw a small network and inspect your own local connectivity.",
+        "application": "Diagnose service communication and network issues.",
+        "deliverable": "Network diagram and troubleshooting notes."
+      }
     },
     {
       "name": "Software Engineering",
@@ -341,7 +779,25 @@
       "prerequisites": [
         "Programming Fundamentals"
       ],
-      "description": "Software development lifecycle and design principles"
+      "description": "Software development lifecycle and design principles",
+      "learning": {
+        "resources": [
+          {
+            "title": "SWEBOK guide",
+            "url": "https://www.computer.org/education/bodies-of-knowledge/software-engineering"
+          }
+        ],
+        "topics": [
+          "Requirements",
+          "design",
+          "version control",
+          "testing",
+          "documentation"
+        ],
+        "practice": "Write requirements and a test plan for a student app.",
+        "application": "Manage software delivery systematically.",
+        "deliverable": "Requirements, design sketch and test plan."
+      }
     },
     {
       "name": "HTML",
@@ -352,7 +808,24 @@
         "hypertext markup language"
       ],
       "prerequisites": [],
-      "description": "Semantic web page markup and structure"
+      "description": "Semantic web page markup and structure",
+      "learning": {
+        "resources": [
+          {
+            "title": "MDN Learn web development",
+            "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+          }
+        ],
+        "topics": [
+          "Semantic elements",
+          "forms",
+          "accessibility",
+          "document structure"
+        ],
+        "practice": "Build an accessible portfolio page with a form.",
+        "application": "Structure accessible web interfaces.",
+        "deliverable": "HTML page with labeled inputs."
+      }
     },
     {
       "name": "CSS",
@@ -365,7 +838,25 @@
       "prerequisites": [
         "HTML"
       ],
-      "description": "Responsive layouts, styles and visual presentation"
+      "description": "Responsive layouts, styles and visual presentation",
+      "learning": {
+        "resources": [
+          {
+            "title": "MDN Learn web development",
+            "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+          }
+        ],
+        "topics": [
+          "Selectors",
+          "box model",
+          "flexbox",
+          "grid",
+          "media queries"
+        ],
+        "practice": "Style a responsive dashboard for mobile and desktop.",
+        "application": "Build responsive, consistent interfaces.",
+        "deliverable": "Responsive stylesheet and screenshots."
+      }
     },
     {
       "name": "JavaScript",
@@ -378,7 +869,25 @@
       "prerequisites": [
         "Programming Fundamentals"
       ],
-      "description": "Browser scripting, asynchronous functions and JavaScript"
+      "description": "Browser scripting, asynchronous functions and JavaScript",
+      "learning": {
+        "resources": [
+          {
+            "title": "MDN JavaScript guide",
+            "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide"
+          }
+        ],
+        "topics": [
+          "Functions",
+          "arrays",
+          "DOM",
+          "promises",
+          "fetch"
+        ],
+        "practice": "Build a searchable list that loads JSON data.",
+        "application": "Create interactive web applications.",
+        "deliverable": "Working browser demo with error handling."
+      }
     },
     {
       "name": "TypeScript",
@@ -390,7 +899,24 @@
       "prerequisites": [
         "JavaScript"
       ],
-      "description": "Typed JavaScript and interfaces"
+      "description": "Typed JavaScript and interfaces",
+      "learning": {
+        "resources": [
+          {
+            "title": "TypeScript handbook",
+            "url": "https://www.typescriptlang.org/docs/handbook/intro.html"
+          }
+        ],
+        "topics": [
+          "Types",
+          "interfaces",
+          "unions",
+          "generics"
+        ],
+        "practice": "Convert a small JavaScript module to TypeScript.",
+        "application": "Catch type errors in larger applications.",
+        "deliverable": "Typed module and successful type check."
+      }
     },
     {
       "name": "React",
@@ -406,7 +932,25 @@
         "CSS",
         "JavaScript"
       ],
-      "description": "Component-based frontend interfaces and hooks"
+      "description": "Component-based frontend interfaces and hooks",
+      "learning": {
+        "resources": [
+          {
+            "title": "React Learn",
+            "url": "https://react.dev/learn"
+          }
+        ],
+        "topics": [
+          "Components",
+          "props",
+          "state",
+          "forms",
+          "effects"
+        ],
+        "practice": "Build a task dashboard with filtering and persistent local state.",
+        "application": "Develop reusable frontend interfaces.",
+        "deliverable": "React repository and working demo."
+      }
     },
     {
       "name": "Node.js",
@@ -419,7 +963,24 @@
       "prerequisites": [
         "JavaScript"
       ],
-      "description": "Server-side JavaScript runtime"
+      "description": "Server-side JavaScript runtime",
+      "learning": {
+        "resources": [
+          {
+            "title": "Node.js Learn",
+            "url": "https://nodejs.org/en/learn"
+          }
+        ],
+        "topics": [
+          "Runtime",
+          "modules",
+          "events",
+          "asynchronous I/O"
+        ],
+        "practice": "Write a server that returns JSON and handles errors.",
+        "application": "Run server-side JavaScript services.",
+        "deliverable": "Node service and README."
+      }
     },
     {
       "name": "Express.js",
@@ -433,7 +994,24 @@
         "Node.js",
         "APIs"
       ],
-      "description": "Node HTTP routes and middleware"
+      "description": "Node HTTP routes and middleware",
+      "learning": {
+        "resources": [
+          {
+            "title": "Express getting started",
+            "url": "https://expressjs.com/en/starter/installing.html"
+          }
+        ],
+        "topics": [
+          "Routing",
+          "middleware",
+          "validation",
+          "errors"
+        ],
+        "practice": "Build a CRUD task API with validation.",
+        "application": "Create backend APIs for web applications.",
+        "deliverable": "API source and sample requests."
+      }
     },
     {
       "name": "FastAPI",
@@ -446,7 +1024,24 @@
         "Python",
         "APIs"
       ],
-      "description": "Python API routes and request validation"
+      "description": "Python API routes and request validation",
+      "learning": {
+        "resources": [
+          {
+            "title": "FastAPI tutorial",
+            "url": "https://fastapi.tiangolo.com/tutorial/"
+          }
+        ],
+        "topics": [
+          "Routes",
+          "Pydantic",
+          "validation",
+          "OpenAPI"
+        ],
+        "practice": "Build a typed expense API with tests.",
+        "application": "Serve Python services and ML predictions.",
+        "deliverable": "Swagger endpoints and API tests."
+      }
     },
     {
       "name": "Django",
@@ -459,7 +1054,24 @@
         "Python",
         "APIs"
       ],
-      "description": "Python web applications and ORM"
+      "description": "Python web applications and ORM",
+      "learning": {
+        "resources": [
+          {
+            "title": "Django tutorial",
+            "url": "https://docs.djangoproject.com/en/stable/intro/tutorial01/"
+          }
+        ],
+        "topics": [
+          "Models",
+          "views",
+          "templates",
+          "migrations"
+        ],
+        "practice": "Build a small event registration app.",
+        "application": "Develop database-backed web applications.",
+        "deliverable": "Django project and setup steps."
+      }
     },
     {
       "name": "Spring Boot",
@@ -474,7 +1086,24 @@
         "Object-Oriented Programming",
         "APIs"
       ],
-      "description": "Java backend services using Spring"
+      "description": "Java backend services using Spring",
+      "learning": {
+        "resources": [
+          {
+            "title": "Spring guides",
+            "url": "https://spring.io/guides"
+          }
+        ],
+        "topics": [
+          "REST controllers",
+          "dependency injection",
+          "validation",
+          "persistence"
+        ],
+        "practice": "Build a small Java REST service.",
+        "application": "Implement Java business applications.",
+        "deliverable": "Service code and endpoint tests."
+      }
     },
     {
       "name": "Android Development",
@@ -488,7 +1117,24 @@
         "Java",
         "Object-Oriented Programming"
       ],
-      "description": "Native Android mobile application development"
+      "description": "Native Android mobile application development",
+      "learning": {
+        "resources": [
+          {
+            "title": "Android developer training",
+            "url": "https://developer.android.com/courses"
+          }
+        ],
+        "topics": [
+          "Activities",
+          "Compose UI",
+          "navigation",
+          "lifecycle"
+        ],
+        "practice": "Create a local notes application.",
+        "application": "Build native mobile applications.",
+        "deliverable": "App source and emulator screenshots."
+      }
     },
     {
       "name": "Kotlin",
@@ -500,7 +1146,24 @@
       "prerequisites": [
         "Programming Fundamentals"
       ],
-      "description": "Kotlin language and mobile development"
+      "description": "Kotlin language and mobile development",
+      "learning": {
+        "resources": [
+          {
+            "title": "Kotlin documentation",
+            "url": "https://kotlinlang.org/docs/home.html"
+          }
+        ],
+        "topics": [
+          "Variables",
+          "null safety",
+          "collections",
+          "classes"
+        ],
+        "practice": "Implement a typed expense calculator.",
+        "application": "Write Android and JVM applications.",
+        "deliverable": "Kotlin program and tests."
+      }
     },
     {
       "name": "Flutter",
@@ -512,7 +1175,24 @@
       "prerequisites": [
         "Programming Fundamentals"
       ],
-      "description": "Cross-platform mobile UI development"
+      "description": "Cross-platform mobile UI development",
+      "learning": {
+        "resources": [
+          {
+            "title": "Flutter documentation",
+            "url": "https://docs.flutter.dev/"
+          }
+        ],
+        "topics": [
+          "Widgets",
+          "layouts",
+          "state",
+          "navigation"
+        ],
+        "practice": "Create a two-screen habit tracker.",
+        "application": "Build cross-platform mobile interfaces.",
+        "deliverable": "Flutter project and screenshots."
+      }
     },
     {
       "name": "UI/UX Design",
@@ -525,7 +1205,24 @@
         "ui design"
       ],
       "prerequisites": [],
-      "description": "User research, interaction design and accessibility"
+      "description": "User research, interaction design and accessibility",
+      "learning": {
+        "resources": [
+          {
+            "title": "Nielsen Norman Group articles",
+            "url": "https://www.nngroup.com/articles/"
+          }
+        ],
+        "topics": [
+          "User research",
+          "information architecture",
+          "usability",
+          "accessibility"
+        ],
+        "practice": "Redesign a student portal and test it with a consenting peer.",
+        "application": "Improve usability and interaction flows.",
+        "deliverable": "Wireframes and usability findings."
+      }
     },
     {
       "name": "Figma",
@@ -538,7 +1235,24 @@
       "prerequisites": [
         "UI/UX Design"
       ],
-      "description": "Interface mockups and interactive prototypes"
+      "description": "Interface mockups and interactive prototypes",
+      "learning": {
+        "resources": [
+          {
+            "title": "Figma help center",
+            "url": "https://help.figma.com/"
+          }
+        ],
+        "topics": [
+          "Frames",
+          "components",
+          "auto layout",
+          "prototypes"
+        ],
+        "practice": "Build a clickable prototype for a dashboard.",
+        "application": "Communicate interface designs to developers.",
+        "deliverable": "Prototype and component library."
+      }
     },
     {
       "name": "Database Management",
@@ -552,7 +1266,24 @@
       "prerequisites": [
         "SQL"
       ],
-      "description": "Relational schema design, normalization and transactions"
+      "description": "Relational schema design, normalization and transactions",
+      "learning": {
+        "resources": [
+          {
+            "title": "PostgreSQL tutorial",
+            "url": "https://www.postgresql.org/docs/current/tutorial.html"
+          }
+        ],
+        "topics": [
+          "Keys",
+          "normalization",
+          "transactions",
+          "indexes"
+        ],
+        "practice": "Design a normalized student registration database.",
+        "application": "Store application data consistently.",
+        "deliverable": "ER diagram and schema."
+      }
     },
     {
       "name": "PostgreSQL",
@@ -565,7 +1296,25 @@
       "prerequisites": [
         "SQL"
       ],
-      "description": "Relational database administration and queries"
+      "description": "Relational database administration and queries",
+      "learning": {
+        "resources": [
+          {
+            "title": "PostgreSQL documentation",
+            "url": "https://www.postgresql.org/docs/current/"
+          }
+        ],
+        "topics": [
+          "Tables",
+          "joins",
+          "indexes",
+          "transactions",
+          "query plans"
+        ],
+        "practice": "Create a local database and compare query plans with indexes.",
+        "application": "Support reliable relational application storage.",
+        "deliverable": "SQL schema and query-plan notes."
+      }
     },
     {
       "name": "MySQL",
@@ -577,7 +1326,24 @@
       "prerequisites": [
         "SQL"
       ],
-      "description": "MySQL relational queries and indexes"
+      "description": "MySQL relational queries and indexes",
+      "learning": {
+        "resources": [
+          {
+            "title": "MySQL reference manual",
+            "url": "https://dev.mysql.com/doc/"
+          }
+        ],
+        "topics": [
+          "Tables",
+          "queries",
+          "indexes",
+          "transactions"
+        ],
+        "practice": "Build a local inventory schema and run reports.",
+        "application": "Support relational web applications.",
+        "deliverable": "SQL scripts and query results."
+      }
     },
     {
       "name": "MongoDB",
@@ -590,7 +1356,25 @@
       "prerequisites": [
         "Programming Fundamentals"
       ],
-      "description": "Document-oriented NoSQL databases"
+      "description": "Document-oriented NoSQL databases",
+      "learning": {
+        "resources": [
+          {
+            "title": "MongoDB documentation",
+            "url": "https://www.mongodb.com/docs/"
+          }
+        ],
+        "topics": [
+          "Documents",
+          "collections",
+          "CRUD",
+          "indexes",
+          "aggregation"
+        ],
+        "practice": "Model a product catalogue with sample documents.",
+        "application": "Store flexible application records.",
+        "deliverable": "Sample documents and aggregation queries."
+      }
     },
     {
       "name": "Excel",
@@ -601,7 +1385,24 @@
         "spreadsheets"
       ],
       "prerequisites": [],
-      "description": "Spreadsheet formulas, pivot tables and reporting"
+      "description": "Spreadsheet formulas, pivot tables and reporting",
+      "learning": {
+        "resources": [
+          {
+            "title": "Microsoft Excel help",
+            "url": "https://support.microsoft.com/en-us/excel"
+          }
+        ],
+        "topics": [
+          "Formulas",
+          "lookup functions",
+          "pivot tables",
+          "charts"
+        ],
+        "practice": "Analyze a sample monthly budget using pivot tables.",
+        "application": "Prepare business reports and operational summaries.",
+        "deliverable": "Workbook with formulas and charts."
+      }
     },
     {
       "name": "Power BI",
@@ -614,7 +1415,25 @@
       "prerequisites": [
         "Data Visualization"
       ],
-      "description": "Business intelligence dashboards and data modeling"
+      "description": "Business intelligence dashboards and data modeling",
+      "learning": {
+        "resources": [
+          {
+            "title": "Microsoft Learn Power BI",
+            "url": "https://learn.microsoft.com/en-us/training/powerplatform/power-bi"
+          }
+        ],
+        "topics": [
+          "Data import",
+          "Power Query",
+          "relationships",
+          "DAX",
+          "visuals"
+        ],
+        "practice": "Create a dashboard from public sales data.",
+        "application": "Deliver interactive business reporting.",
+        "deliverable": "Report file and screenshots."
+      }
     },
     {
       "name": "Tableau",
@@ -626,7 +1445,25 @@
       "prerequisites": [
         "Data Visualization"
       ],
-      "description": "Visual analytics and interactive dashboards"
+      "description": "Visual analytics and interactive dashboards",
+      "learning": {
+        "resources": [
+          {
+            "title": "Tableau learning",
+            "url": "https://www.tableau.com/learn/training"
+          }
+        ],
+        "topics": [
+          "Dimensions",
+          "measures",
+          "filters",
+          "charts",
+          "dashboards"
+        ],
+        "practice": "Create a public-data dashboard with filters.",
+        "application": "Explore and communicate business trends.",
+        "deliverable": "Workbook or screenshots and findings."
+      }
     },
     {
       "name": "Data Cleaning",
@@ -639,7 +1476,24 @@
       "prerequisites": [
         "Pandas"
       ],
-      "description": "Missing values, duplicates and data preparation"
+      "description": "Missing values, duplicates and data preparation",
+      "learning": {
+        "resources": [
+          {
+            "title": "Pandas user guide",
+            "url": "https://pandas.pydata.org/docs/user_guide/index.html"
+          }
+        ],
+        "topics": [
+          "Missing values",
+          "duplicates",
+          "types",
+          "outliers"
+        ],
+        "practice": "Clean a messy public CSV and record every transformation.",
+        "application": "Improve reliability of downstream analysis.",
+        "deliverable": "Cleaning notebook and before/after summary."
+      }
     },
     {
       "name": "ETL",
@@ -653,7 +1507,24 @@
         "SQL",
         "Python"
       ],
-      "description": "Data ingestion, transformation and loading"
+      "description": "Data ingestion, transformation and loading",
+      "learning": {
+        "resources": [
+          {
+            "title": "Microsoft Learn data integration",
+            "url": "https://learn.microsoft.com/en-us/training/"
+          }
+        ],
+        "topics": [
+          "Extraction",
+          "validation",
+          "transformation",
+          "loading"
+        ],
+        "practice": "Build a Python pipeline from CSV into a local SQL database.",
+        "application": "Move data between operational and analytics systems.",
+        "deliverable": "Pipeline code, schema and validation log."
+      }
     },
     {
       "name": "Apache Spark",
@@ -667,7 +1538,24 @@
         "Python",
         "SQL"
       ],
-      "description": "Distributed data processing and analytics"
+      "description": "Distributed data processing and analytics",
+      "learning": {
+        "resources": [
+          {
+            "title": "Spark documentation",
+            "url": "https://spark.apache.org/docs/latest/"
+          }
+        ],
+        "topics": [
+          "DataFrames",
+          "transformations",
+          "actions",
+          "partitioning"
+        ],
+        "practice": "Aggregate a public dataset using local PySpark.",
+        "application": "Process larger datasets with distributed abstractions.",
+        "deliverable": "Spark script and sample output."
+      }
     },
     {
       "name": "Apache Airflow",
@@ -681,7 +1569,24 @@
         "Python",
         "ETL"
       ],
-      "description": "Scheduling and orchestrating data pipelines"
+      "description": "Scheduling and orchestrating data pipelines",
+      "learning": {
+        "resources": [
+          {
+            "title": "Airflow tutorial",
+            "url": "https://airflow.apache.org/docs/apache-airflow/stable/tutorial/"
+          }
+        ],
+        "topics": [
+          "DAGs",
+          "tasks",
+          "scheduling",
+          "retries"
+        ],
+        "practice": "Create a local DAG for a small ETL pipeline.",
+        "application": "Schedule and monitor data workflows.",
+        "deliverable": "DAG file and run evidence."
+      }
     },
     {
       "name": "Scikit-learn",
@@ -694,7 +1599,24 @@
       "prerequisites": [
         "Machine Learning"
       ],
-      "description": "Machine learning estimators, preprocessing and pipelines"
+      "description": "Machine learning estimators, preprocessing and pipelines",
+      "learning": {
+        "resources": [
+          {
+            "title": "Scikit-learn user guide",
+            "url": "https://scikit-learn.org/stable/user_guide.html"
+          }
+        ],
+        "topics": [
+          "Preprocessing",
+          "estimators",
+          "pipelines",
+          "validation"
+        ],
+        "practice": "Compare two classifiers using the same train/test split.",
+        "application": "Build reproducible ML workflows.",
+        "deliverable": "Pipeline notebook and evaluation table."
+      }
     },
     {
       "name": "Model Evaluation",
@@ -708,7 +1630,25 @@
       "prerequisites": [
         "Machine Learning"
       ],
-      "description": "Validation, metrics and model selection"
+      "description": "Validation, metrics and model selection",
+      "learning": {
+        "resources": [
+          {
+            "title": "Scikit-learn model evaluation",
+            "url": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+          }
+        ],
+        "topics": [
+          "Precision",
+          "recall",
+          "F1",
+          "confusion matrix",
+          "cross-validation"
+        ],
+        "practice": "Evaluate a classifier and discuss false positives and negatives.",
+        "application": "Select models against meaningful performance criteria.",
+        "deliverable": "Metrics report and error analysis."
+      }
     },
     {
       "name": "PyTorch",
@@ -721,7 +1661,24 @@
       "prerequisites": [
         "Deep Learning"
       ],
-      "description": "Tensor computation and neural network training"
+      "description": "Tensor computation and neural network training",
+      "learning": {
+        "resources": [
+          {
+            "title": "PyTorch tutorials",
+            "url": "https://docs.pytorch.org/tutorials/"
+          }
+        ],
+        "topics": [
+          "Tensors",
+          "autograd",
+          "datasets",
+          "training loops"
+        ],
+        "practice": "Train a small neural classifier and record validation loss.",
+        "application": "Develop and evaluate deep learning models.",
+        "deliverable": "Training code and loss curves."
+      }
     },
     {
       "name": "TensorFlow",
@@ -734,7 +1691,24 @@
       "prerequisites": [
         "Deep Learning"
       ],
-      "description": "Neural network modeling and training"
+      "description": "Neural network modeling and training",
+      "learning": {
+        "resources": [
+          {
+            "title": "TensorFlow tutorials",
+            "url": "https://www.tensorflow.org/tutorials"
+          }
+        ],
+        "topics": [
+          "Tensors",
+          "Keras models",
+          "training",
+          "evaluation"
+        ],
+        "practice": "Train an image classifier with a small public dataset.",
+        "application": "Build neural-network applications.",
+        "deliverable": "Notebook and evaluation results."
+      }
     },
     {
       "name": "OpenCV",
@@ -747,7 +1721,24 @@
       "prerequisites": [
         "Computer Vision"
       ],
-      "description": "Image processing and computer vision library"
+      "description": "Image processing and computer vision library",
+      "learning": {
+        "resources": [
+          {
+            "title": "OpenCV tutorials",
+            "url": "https://docs.opencv.org/4.x/d9/df8/tutorial_root.html"
+          }
+        ],
+        "topics": [
+          "Image I/O",
+          "color conversion",
+          "filtering",
+          "contours"
+        ],
+        "practice": "Build a simple document-edge detector using sample images.",
+        "application": "Implement visual preprocessing in vision applications.",
+        "deliverable": "Demo script and input/output images."
+      }
     },
     {
       "name": "Transformers",
@@ -761,7 +1752,24 @@
         "Deep Learning",
         "Natural Language Processing"
       ],
-      "description": "Attention-based language model architectures"
+      "description": "Attention-based language model architectures",
+      "learning": {
+        "resources": [
+          {
+            "title": "Hugging Face LLM course",
+            "url": "https://huggingface.co/learn/llm-course/"
+          }
+        ],
+        "topics": [
+          "Attention",
+          "tokenizers",
+          "pretrained models",
+          "inference"
+        ],
+        "practice": "Compare text embeddings or classifications for sample sentences.",
+        "application": "Use pretrained language models in text applications.",
+        "deliverable": "Notebook and error analysis."
+      }
     },
     {
       "name": "Generative AI",
@@ -776,7 +1784,24 @@
       "prerequisites": [
         "Transformers"
       ],
-      "description": "Generative models and language-model applications"
+      "description": "Generative models and language-model applications",
+      "learning": {
+        "resources": [
+          {
+            "title": "Hugging Face LLM course",
+            "url": "https://huggingface.co/learn/llm-course/"
+          }
+        ],
+        "topics": [
+          "Prompt design",
+          "inference",
+          "evaluation",
+          "hallucinations"
+        ],
+        "practice": "Evaluate a small model on a defined summarization task.",
+        "application": "Prototype AI assistants with output validation.",
+        "deliverable": "Examples, evaluation criteria and limitations."
+      }
     },
     {
       "name": "RAG",
@@ -789,7 +1814,25 @@
       "prerequisites": [
         "Generative AI"
       ],
-      "description": "Retrieval augmented generation and grounded document search"
+      "description": "Retrieval augmented generation and grounded document search",
+      "learning": {
+        "resources": [
+          {
+            "title": "Hugging Face cookbook",
+            "url": "https://huggingface.co/learn/cookbook/"
+          }
+        ],
+        "topics": [
+          "Chunking",
+          "embeddings",
+          "retrieval",
+          "grounding",
+          "evaluation"
+        ],
+        "practice": "Create a searchable question-answer demo over public notes with citations.",
+        "application": "Build document assistants that retrieve supporting text.",
+        "deliverable": "Repository and grounded answer examples."
+      }
     },
     {
       "name": "MLOps",
@@ -804,7 +1847,24 @@
         "Docker",
         "CI/CD"
       ],
-      "description": "Model deployment, monitoring and lifecycle management"
+      "description": "Model deployment, monitoring and lifecycle management",
+      "learning": {
+        "resources": [
+          {
+            "title": "Google Cloud MLOps guide",
+            "url": "https://cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning"
+          }
+        ],
+        "topics": [
+          "Model versioning",
+          "deployment",
+          "monitoring",
+          "CI/CD"
+        ],
+        "practice": "Package a small trained model and add automated prediction tests.",
+        "application": "Maintain reliable model-serving workflows.",
+        "deliverable": "Container, tests and monitoring plan."
+      }
     },
     {
       "name": "AWS",
@@ -818,7 +1878,24 @@
         "Computer Networks",
         "Linux"
       ],
-      "description": "Cloud compute, storage and identity on AWS"
+      "description": "Cloud compute, storage and identity on AWS",
+      "learning": {
+        "resources": [
+          {
+            "title": "AWS Skill Builder",
+            "url": "https://skillbuilder.aws/"
+          }
+        ],
+        "topics": [
+          "Compute",
+          "storage",
+          "IAM",
+          "budgets"
+        ],
+        "practice": "Design a small cloud architecture; use local or free training labs where available.",
+        "application": "Plan cloud deployment and manage access responsibly.",
+        "deliverable": "Architecture diagram and cost assumptions."
+      }
     },
     {
       "name": "Azure",
@@ -832,7 +1909,25 @@
         "Computer Networks",
         "Linux"
       ],
-      "description": "Cloud computing services on Microsoft Azure"
+      "description": "Cloud computing services on Microsoft Azure",
+      "learning": {
+        "resources": [
+          {
+            "title": "Microsoft Learn Azure",
+            "url": "https://learn.microsoft.com/en-us/training/azure/"
+          }
+        ],
+        "topics": [
+          "Compute",
+          "storage",
+          "networking",
+          "identity",
+          "budgets"
+        ],
+        "practice": "Design an Azure architecture and complete a suitable sandbox module.",
+        "application": "Plan cloud-hosted applications.",
+        "deliverable": "Architecture and training notes."
+      }
     },
     {
       "name": "Google Cloud",
@@ -846,7 +1941,25 @@
         "Computer Networks",
         "Linux"
       ],
-      "description": "Cloud compute and storage on Google Cloud"
+      "description": "Cloud compute and storage on Google Cloud",
+      "learning": {
+        "resources": [
+          {
+            "title": "Google Cloud training",
+            "url": "https://cloud.google.com/learn/training"
+          }
+        ],
+        "topics": [
+          "Compute",
+          "storage",
+          "IAM",
+          "networking",
+          "budgets"
+        ],
+        "practice": "Design a service architecture using training material or local simulation.",
+        "application": "Plan scalable cloud workloads.",
+        "deliverable": "Architecture diagram and cost notes."
+      }
     },
     {
       "name": "Kubernetes",
@@ -860,7 +1973,24 @@
         "Docker",
         "Linux"
       ],
-      "description": "Container orchestration, pods and deployments"
+      "description": "Container orchestration, pods and deployments",
+      "learning": {
+        "resources": [
+          {
+            "title": "Kubernetes basics",
+            "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/"
+          }
+        ],
+        "topics": [
+          "Pods",
+          "deployments",
+          "services",
+          "scaling"
+        ],
+        "practice": "Deploy a demo container to a local cluster.",
+        "application": "Manage containerized services.",
+        "deliverable": "Manifests and local deployment evidence."
+      }
     },
     {
       "name": "CI/CD",
@@ -876,7 +2006,25 @@
       "prerequisites": [
         "Git"
       ],
-      "description": "Automated build, testing and release workflows"
+      "description": "Automated build, testing and release workflows",
+      "learning": {
+        "resources": [
+          {
+            "title": "GitHub Actions documentation",
+            "url": "https://docs.github.com/en/actions"
+          }
+        ],
+        "topics": [
+          "Workflows",
+          "jobs",
+          "tests",
+          "artifacts",
+          "secrets"
+        ],
+        "practice": "Add an automated test workflow to a sample repository.",
+        "application": "Automate build and release checks.",
+        "deliverable": "Workflow file and successful run."
+      }
     },
     {
       "name": "Terraform",
@@ -890,7 +2038,25 @@
         "Linux",
         "Computer Networks"
       ],
-      "description": "Declarative infrastructure provisioning"
+      "description": "Declarative infrastructure provisioning",
+      "learning": {
+        "resources": [
+          {
+            "title": "HashiCorp Terraform tutorials",
+            "url": "https://developer.hashicorp.com/terraform/tutorials"
+          }
+        ],
+        "topics": [
+          "Providers",
+          "state",
+          "variables",
+          "plan",
+          "apply"
+        ],
+        "practice": "Create a local-only Terraform example and inspect its plan.",
+        "application": "Define reproducible infrastructure.",
+        "deliverable": "Configuration and plan output."
+      }
     },
     {
       "name": "Bash",
@@ -903,7 +2069,25 @@
       "prerequisites": [
         "Linux"
       ],
-      "description": "Linux shell scripting and automation"
+      "description": "Linux shell scripting and automation",
+      "learning": {
+        "resources": [
+          {
+            "title": "GNU Bash manual",
+            "url": "https://www.gnu.org/software/bash/manual/"
+          }
+        ],
+        "topics": [
+          "Variables",
+          "quoting",
+          "loops",
+          "pipes",
+          "exit codes"
+        ],
+        "practice": "Write a local backup script with error handling.",
+        "application": "Automate repeatable developer and server tasks.",
+        "deliverable": "Script and test log."
+      }
     },
     {
       "name": "Software Testing",
@@ -917,7 +2101,24 @@
       "prerequisites": [
         "Programming Fundamentals"
       ],
-      "description": "Test design, test cases and regression testing"
+      "description": "Test design, test cases and regression testing",
+      "learning": {
+        "resources": [
+          {
+            "title": "pytest documentation",
+            "url": "https://docs.pytest.org/en/stable/"
+          }
+        ],
+        "topics": [
+          "Unit tests",
+          "fixtures",
+          "assertions",
+          "edge cases"
+        ],
+        "practice": "Write tests for a small calculator or API module.",
+        "application": "Prevent regressions during development.",
+        "deliverable": "Test suite and run results."
+      }
     },
     {
       "name": "Selenium",
@@ -931,7 +2132,24 @@
         "Software Testing",
         "Python"
       ],
-      "description": "Automated browser functional testing"
+      "description": "Automated browser functional testing",
+      "learning": {
+        "resources": [
+          {
+            "title": "Selenium documentation",
+            "url": "https://www.selenium.dev/documentation/"
+          }
+        ],
+        "topics": [
+          "Locators",
+          "waits",
+          "browser actions",
+          "assertions"
+        ],
+        "practice": "Automate form tests on your own local demo page.",
+        "application": "Verify browser-based user workflows.",
+        "deliverable": "Test scripts and execution evidence."
+      }
     },
     {
       "name": "API Testing",
@@ -945,7 +2163,24 @@
         "APIs",
         "Software Testing"
       ],
-      "description": "HTTP endpoint testing and validation"
+      "description": "HTTP endpoint testing and validation",
+      "learning": {
+        "resources": [
+          {
+            "title": "Postman learning center",
+            "url": "https://learning.postman.com/"
+          }
+        ],
+        "topics": [
+          "Requests",
+          "headers",
+          "status codes",
+          "assertions"
+        ],
+        "practice": "Test a locally running CRUD API including invalid inputs.",
+        "application": "Validate service contracts and error handling.",
+        "deliverable": "Collection and test report."
+      }
     },
     {
       "name": "Cybersecurity Fundamentals",
@@ -957,7 +2192,24 @@
         "cybersecurity basics"
       ],
       "prerequisites": [],
-      "description": "Security principles, threats, confidentiality and integrity"
+      "description": "Security principles, threats, confidentiality and integrity",
+      "learning": {
+        "resources": [
+          {
+            "title": "Cisco Skills for All",
+            "url": "https://skillsforall.com/"
+          }
+        ],
+        "topics": [
+          "CIA triad",
+          "threats",
+          "controls",
+          "safe practices"
+        ],
+        "practice": "Create a threat model for a fictional student portal.",
+        "application": "Identify and reduce security risks.",
+        "deliverable": "Threat model and mitigation checklist."
+      }
     },
     {
       "name": "Network Security",
@@ -971,7 +2223,24 @@
         "Computer Networks",
         "Cybersecurity Fundamentals"
       ],
-      "description": "Network protection, access control and monitoring"
+      "description": "Network protection, access control and monitoring",
+      "learning": {
+        "resources": [
+          {
+            "title": "Cisco Skills for All",
+            "url": "https://skillsforall.com/"
+          }
+        ],
+        "topics": [
+          "Segmentation",
+          "firewall policy",
+          "monitoring",
+          "least privilege"
+        ],
+        "practice": "Design a defensive network diagram for a fictional lab.",
+        "application": "Protect networks and review access rules.",
+        "deliverable": "Diagram and defensive policy rationale."
+      }
     },
     {
       "name": "Cryptography",
@@ -985,7 +2254,24 @@
         "Mathematics",
         "Cybersecurity Fundamentals"
       ],
-      "description": "Encryption, hashing and digital signatures"
+      "description": "Encryption, hashing and digital signatures",
+      "learning": {
+        "resources": [
+          {
+            "title": "Cryptography documentation",
+            "url": "https://cryptography.io/en/latest/"
+          }
+        ],
+        "topics": [
+          "Hashing",
+          "symmetric encryption",
+          "signatures",
+          "key management"
+        ],
+        "practice": "Use a vetted library to encrypt and decrypt your own sample text.",
+        "application": "Protect application data using established primitives.",
+        "deliverable": "Demonstration and security assumptions."
+      }
     },
     {
       "name": "Security Monitoring",
@@ -1000,7 +2286,24 @@
         "Network Security",
         "Linux"
       ],
-      "description": "Security logs, alerts and incident triage"
+      "description": "Security logs, alerts and incident triage",
+      "learning": {
+        "resources": [
+          {
+            "title": "Elastic security documentation",
+            "url": "https://www.elastic.co/guide/en/security/current/index.html"
+          }
+        ],
+        "topics": [
+          "Logs",
+          "events",
+          "alert rules",
+          "triage"
+        ],
+        "practice": "Review synthetic security logs and classify alert severity.",
+        "application": "Detect and investigate suspicious events defensively.",
+        "deliverable": "Alert triage worksheet and findings."
+      }
     },
     {
       "name": "Incident Response",
@@ -1013,7 +2316,25 @@
       "prerequisites": [
         "Security Monitoring"
       ],
-      "description": "Security incident detection, containment and recovery"
+      "description": "Security incident detection, containment and recovery",
+      "learning": {
+        "resources": [
+          {
+            "title": "NIST incident response resources",
+            "url": "https://csrc.nist.gov/projects/incident-response"
+          }
+        ],
+        "topics": [
+          "Preparation",
+          "detection",
+          "containment",
+          "recovery",
+          "lessons learned"
+        ],
+        "practice": "Run a tabletop exercise for a fictional account compromise.",
+        "application": "Coordinate defensive incident handling.",
+        "deliverable": "Incident timeline and response plan."
+      }
     },
     {
       "name": "Web Security",
@@ -1027,7 +2348,24 @@
         "APIs",
         "Cybersecurity Fundamentals"
       ],
-      "description": "Secure web development, authentication and vulnerability prevention"
+      "description": "Secure web development, authentication and vulnerability prevention",
+      "learning": {
+        "resources": [
+          {
+            "title": "OWASP Cheat Sheet Series",
+            "url": "https://cheatsheetseries.owasp.org/"
+          }
+        ],
+        "topics": [
+          "Input validation",
+          "authentication",
+          "sessions",
+          "access control"
+        ],
+        "practice": "Review your own local application against a secure coding checklist.",
+        "application": "Build safer web services.",
+        "deliverable": "Checklist, remediation notes and tests."
+      }
     },
     {
       "name": "Identity and Access Management",
@@ -1040,7 +2378,25 @@
       "prerequisites": [
         "Cybersecurity Fundamentals"
       ],
-      "description": "Identity, roles and least-privilege access"
+      "description": "Identity, roles and least-privilege access",
+      "learning": {
+        "resources": [
+          {
+            "title": "Microsoft Learn security training",
+            "url": "https://learn.microsoft.com/en-us/training/"
+          }
+        ],
+        "topics": [
+          "Authentication",
+          "authorization",
+          "roles",
+          "MFA",
+          "least privilege"
+        ],
+        "practice": "Define role permissions for a fictional student management system.",
+        "application": "Control access to organizational resources.",
+        "deliverable": "Role-permission matrix and test scenarios."
+      }
     },
     {
       "name": "Communication",
@@ -1052,7 +2408,24 @@
         "written communication"
       ],
       "prerequisites": [],
-      "description": "Clear technical communication and documentation"
+      "description": "Clear technical communication and documentation",
+      "learning": {
+        "resources": [
+          {
+            "title": "Purdue OWL professional writing",
+            "url": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/index.html"
+          }
+        ],
+        "topics": [
+          "Audience",
+          "structure",
+          "clarity",
+          "technical documentation"
+        ],
+        "practice": "Write a one-page explanation of a technical project for a nontechnical reader.",
+        "application": "Explain decisions to peers, recruiters and stakeholders.",
+        "deliverable": "README and one-page summary."
+      }
     },
     {
       "name": "Project Management",
@@ -1064,7 +2437,25 @@
         "project planning"
       ],
       "prerequisites": [],
-      "description": "Planning, delivery and team coordination"
+      "description": "Planning, delivery and team coordination",
+      "learning": {
+        "resources": [
+          {
+            "title": "Scrum Guide",
+            "url": "https://scrumguides.org/"
+          }
+        ],
+        "topics": [
+          "Goals",
+          "backlog",
+          "sprint planning",
+          "review",
+          "retrospectives"
+        ],
+        "practice": "Plan a two-week project with tasks and acceptance criteria.",
+        "application": "Coordinate work and delivery milestones.",
+        "deliverable": "Backlog, schedule and retrospective."
+      }
     },
     {
       "name": "Problem Solving",
@@ -1075,7 +2466,24 @@
         "analytical thinking"
       ],
       "prerequisites": [],
-      "description": "Structured reasoning and problem decomposition"
+      "description": "Structured reasoning and problem decomposition",
+      "learning": {
+        "resources": [
+          {
+            "title": "CS50x",
+            "url": "https://cs50.harvard.edu/x/"
+          }
+        ],
+        "topics": [
+          "Decomposition",
+          "pseudocode",
+          "test cases",
+          "debugging"
+        ],
+        "practice": "Solve three small programming problems and explain alternative approaches.",
+        "application": "Break unfamiliar problems into verifiable steps.",
+        "deliverable": "Solutions and reasoning notes."
+      }
     }
   ],
   "subjects": [
@@ -1202,7 +2610,21 @@
         "Pandas",
         "Machine Learning",
         "Deep Learning"
-      ]
+      ],
+      "project": {
+        "title": "Predictive model service",
+        "brief": "Train a baseline model on public data, validate it, and expose predictions through a small API.",
+        "deliverable": "Notebook, evaluation report, API and README",
+        "required_skills": [
+          "Python",
+          "Statistics",
+          "Probability",
+          "NumPy",
+          "Pandas",
+          "Machine Learning",
+          "Deep Learning"
+        ]
+      }
     },
     "Data Scientist": {
       "aliases": [
@@ -1218,7 +2640,22 @@
         "Pandas",
         "Machine Learning",
         "Data Visualization"
-      ]
+      ],
+      "project": {
+        "title": "Public dataset prediction study",
+        "brief": "Clean a public dataset, explore patterns, compare models and explain limitations.",
+        "deliverable": "Notebook, plots, metrics and short report",
+        "required_skills": [
+          "Python",
+          "SQL",
+          "Statistics",
+          "Probability",
+          "NumPy",
+          "Pandas",
+          "Machine Learning",
+          "Data Visualization"
+        ]
+      }
     },
     "Computer Vision Engineer": {
       "aliases": [
@@ -1231,7 +2668,19 @@
         "Machine Learning",
         "Deep Learning",
         "Computer Vision"
-      ]
+      ],
+      "project": {
+        "title": "Image classification demo",
+        "brief": "Use a public image dataset, preprocess images, train a baseline and review errors.",
+        "deliverable": "Notebook, prediction examples and metrics",
+        "required_skills": [
+          "Python",
+          "NumPy",
+          "Machine Learning",
+          "Deep Learning",
+          "Computer Vision"
+        ]
+      }
     },
     "NLP Engineer": {
       "aliases": [
@@ -1243,7 +2692,18 @@
         "Machine Learning",
         "Deep Learning",
         "Natural Language Processing"
-      ]
+      ],
+      "project": {
+        "title": "Document classification assistant",
+        "brief": "Classify public text documents and compare predictions with human labels.",
+        "deliverable": "Notebook, classification report and examples",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "Deep Learning",
+          "Natural Language Processing"
+        ]
+      }
     },
     "Backend Developer": {
       "aliases": [
@@ -1257,7 +2717,20 @@
         "SQL",
         "APIs",
         "Docker"
-      ]
+      ],
+      "project": {
+        "title": "Student course REST API",
+        "brief": "Implement CRUD routes, validation and database persistence; add tests.",
+        "deliverable": "API repository, schema, Swagger and tests",
+        "required_skills": [
+          "Programming Fundamentals",
+          "Data Structures",
+          "Git",
+          "SQL",
+          "APIs",
+          "Docker"
+        ]
+      }
     },
     "Frontend Developer": {
       "aliases": [
@@ -1272,7 +2745,21 @@
         "Git",
         "TypeScript",
         "APIs"
-      ]
+      ],
+      "project": {
+        "title": "Responsive student dashboard",
+        "brief": "Build an accessible React dashboard consuming sample API data.",
+        "deliverable": "Responsive demo, source and accessibility notes",
+        "required_skills": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "React",
+          "Git",
+          "TypeScript",
+          "APIs"
+        ]
+      }
     },
     "Full Stack Developer": {
       "aliases": [
@@ -1290,7 +2777,24 @@
         "Git",
         "APIs",
         "Software Testing"
-      ]
+      ],
+      "project": {
+        "title": "Campus task manager",
+        "brief": "Build a frontend and backend with database persistence, validation and tests.",
+        "deliverable": "Working full-stack demo, schema and README",
+        "required_skills": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "React",
+          "Node.js",
+          "Express.js",
+          "SQL",
+          "Git",
+          "APIs",
+          "Software Testing"
+        ]
+      }
     },
     "Software Engineer": {
       "aliases": [
@@ -1306,7 +2810,22 @@
         "Software Engineering",
         "Software Testing",
         "Problem Solving"
-      ]
+      ],
+      "project": {
+        "title": "Student library management tool",
+        "brief": "Design modular features, implement them and add automated regression tests.",
+        "deliverable": "Code, design notes and test suite",
+        "required_skills": [
+          "Programming Fundamentals",
+          "Data Structures",
+          "Algorithms",
+          "Object-Oriented Programming",
+          "Git",
+          "Software Engineering",
+          "Software Testing",
+          "Problem Solving"
+        ]
+      }
     },
     "Java Developer": {
       "aliases": [
@@ -1320,7 +2839,21 @@
         "Git",
         "APIs",
         "Software Testing"
-      ]
+      ],
+      "project": {
+        "title": "Library REST service",
+        "brief": "Implement a Spring Boot API with relational persistence and tests.",
+        "deliverable": "Java repository, API examples and tests",
+        "required_skills": [
+          "Java",
+          "Object-Oriented Programming",
+          "Spring Boot",
+          "SQL",
+          "Git",
+          "APIs",
+          "Software Testing"
+        ]
+      }
     },
     "Python Developer": {
       "aliases": [
@@ -1333,7 +2866,20 @@
         "SQL",
         "FastAPI",
         "Software Testing"
-      ]
+      ],
+      "project": {
+        "title": "Expense tracking API",
+        "brief": "Implement a typed Python service with persistence, error handling and tests.",
+        "deliverable": "FastAPI project and test report",
+        "required_skills": [
+          "Python",
+          "Object-Oriented Programming",
+          "Git",
+          "SQL",
+          "FastAPI",
+          "Software Testing"
+        ]
+      }
     },
     "Data Analyst": {
       "aliases": [
@@ -1348,7 +2894,22 @@
         "Data Visualization",
         "Power BI",
         "Communication"
-      ]
+      ],
+      "project": {
+        "title": "Student performance analytics dashboard",
+        "brief": "Analyze an anonymized or public dataset, summarize findings in SQL and charts.",
+        "deliverable": "SQL queries, dashboard and findings",
+        "required_skills": [
+          "SQL",
+          "Excel",
+          "Statistics",
+          "Pandas",
+          "Data Cleaning",
+          "Data Visualization",
+          "Power BI",
+          "Communication"
+        ]
+      }
     },
     "Business Intelligence Analyst": {
       "aliases": [
@@ -1362,7 +2923,20 @@
         "Power BI",
         "Tableau",
         "Communication"
-      ]
+      ],
+      "project": {
+        "title": "Sales KPI dashboard",
+        "brief": "Model a public sales dataset and define clear KPI calculations.",
+        "deliverable": "BI report, metrics definitions and screenshots",
+        "required_skills": [
+          "SQL",
+          "Excel",
+          "Data Visualization",
+          "Power BI",
+          "Tableau",
+          "Communication"
+        ]
+      }
     },
     "Data Engineer": {
       "aliases": [
@@ -1377,7 +2951,22 @@
         "Apache Airflow",
         "Docker",
         "Git"
-      ]
+      ],
+      "project": {
+        "title": "Local data pipeline",
+        "brief": "Ingest a public CSV, transform and validate records, load a database and schedule the workflow.",
+        "deliverable": "ETL scripts, DAG and data quality report",
+        "required_skills": [
+          "Python",
+          "SQL",
+          "ETL",
+          "PostgreSQL",
+          "Apache Spark",
+          "Apache Airflow",
+          "Docker",
+          "Git"
+        ]
+      }
     },
     "AI Engineer": {
       "aliases": [
@@ -1393,7 +2982,22 @@
         "RAG",
         "APIs",
         "Docker"
-      ]
+      ],
+      "project": {
+        "title": "Document question-answer assistant",
+        "brief": "Retrieve passages from public documents and generate answers with source evidence; evaluate grounding.",
+        "deliverable": "Demo, retrieval examples and limitations",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "Deep Learning",
+          "Transformers",
+          "Generative AI",
+          "RAG",
+          "APIs",
+          "Docker"
+        ]
+      }
     },
     "MLOps Engineer": {
       "aliases": [
@@ -1407,7 +3011,21 @@
         "CI/CD",
         "MLOps",
         "AWS"
-      ]
+      ],
+      "project": {
+        "title": "Reproducible ML deployment",
+        "brief": "Version a small model, package inference and automate tests.",
+        "deliverable": "Container, CI workflow and monitoring plan",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "Docker",
+          "Kubernetes",
+          "CI/CD",
+          "MLOps",
+          "AWS"
+        ]
+      }
     },
     "DevOps Engineer": {
       "aliases": [
@@ -1422,7 +3040,22 @@
         "Bash",
         "Terraform",
         "AWS"
-      ]
+      ],
+      "project": {
+        "title": "Automated application release",
+        "brief": "Containerize a demo, add CI, and deploy to a local cluster.",
+        "deliverable": "Dockerfile, workflow and deployment manifests",
+        "required_skills": [
+          "Linux",
+          "Git",
+          "Docker",
+          "Kubernetes",
+          "CI/CD",
+          "Bash",
+          "Terraform",
+          "AWS"
+        ]
+      }
     },
     "Cloud Engineer": {
       "aliases": [
@@ -1436,7 +3069,20 @@
         "Docker",
         "Terraform",
         "Identity and Access Management"
-      ]
+      ],
+      "project": {
+        "title": "Cloud architecture prototype",
+        "brief": "Design an application deployment with compute, storage, network and access controls; document costs.",
+        "deliverable": "Architecture, infrastructure plan and budget assumptions",
+        "required_skills": [
+          "Linux",
+          "Computer Networks",
+          "AWS",
+          "Docker",
+          "Terraform",
+          "Identity and Access Management"
+        ]
+      }
     },
     "Cybersecurity Analyst": {
       "aliases": [
@@ -1451,7 +3097,21 @@
         "Security Monitoring",
         "Incident Response",
         "Cryptography"
-      ]
+      ],
+      "project": {
+        "title": "Defensive alert triage lab",
+        "brief": "Analyze synthetic logs and create a response plan for a fictional incident.",
+        "deliverable": "Triage worksheet, network diagram and response plan",
+        "required_skills": [
+          "Cybersecurity Fundamentals",
+          "Computer Networks",
+          "Linux",
+          "Network Security",
+          "Security Monitoring",
+          "Incident Response",
+          "Cryptography"
+        ]
+      }
     },
     "QA Engineer": {
       "aliases": [
@@ -1464,7 +3124,19 @@
         "Selenium",
         "Git",
         "SQL"
-      ]
+      ],
+      "project": {
+        "title": "Automated test suite",
+        "brief": "Create unit, API and browser tests for your own sample application.",
+        "deliverable": "Test code, cases and execution report",
+        "required_skills": [
+          "Software Testing",
+          "API Testing",
+          "Selenium",
+          "Git",
+          "SQL"
+        ]
+      }
     },
     "Android Developer": {
       "aliases": [
@@ -1478,7 +3150,20 @@
         "APIs",
         "Git",
         "Software Testing"
-      ]
+      ],
+      "project": {
+        "title": "Campus notes app",
+        "brief": "Build a native notes app with navigation, persistence and tests.",
+        "deliverable": "Source, emulator screenshots and test notes",
+        "required_skills": [
+          "Java",
+          "Kotlin",
+          "Android Development",
+          "APIs",
+          "Git",
+          "Software Testing"
+        ]
+      }
     },
     "Mobile App Developer": {
       "aliases": [
@@ -1491,7 +3176,19 @@
         "Git",
         "UI/UX Design",
         "Software Testing"
-      ]
+      ],
+      "project": {
+        "title": "Cross-platform habit tracker",
+        "brief": "Build a Flutter app with navigation, local state and tests.",
+        "deliverable": "App source, screenshots and test results",
+        "required_skills": [
+          "Flutter",
+          "APIs",
+          "Git",
+          "UI/UX Design",
+          "Software Testing"
+        ]
+      }
     },
     "UI/UX Designer": {
       "aliases": [
@@ -1505,7 +3202,19 @@
         "HTML",
         "CSS",
         "Communication"
-      ]
+      ],
+      "project": {
+        "title": "Student portal redesign",
+        "brief": "Research a student workflow, build accessible wireframes and test a clickable prototype.",
+        "deliverable": "Prototype, design rationale and usability findings",
+        "required_skills": [
+          "UI/UX Design",
+          "Figma",
+          "HTML",
+          "CSS",
+          "Communication"
+        ]
+      }
     }
   }
 }

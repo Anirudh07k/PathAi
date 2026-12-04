@@ -74,3 +74,12 @@ def test_market_sample():
 
 def test_market_empty():
     assert client.post("/api/market-insights",json={"descriptions":[" "]}).status_code == 400
+
+def test_learning_catalog_and_plan():
+    data = client.get("/api/catalog").json()
+    assert all(s["learning"]["resources"][0]["url"].startswith("https://") and s["learning"]["practice"] and s["learning"]["topics"] and s["learning"]["deliverable"] for s in data["skills"])
+    assert all(r["project"]["required_skills"] == r["skills"] for r in data["roles"])
+    result = client.post("/api/plan",json={"required_skills":["Pandas"],"known_skills":["Python"],"days":2,"hours_per_day":5}).json()["plan"]
+    assert result["scheduled"][0]["skill"] == "NumPy"
+    assert result["scheduled"][0]["learning"]["resources"]
+    assert result["deferred_learning"][0]["skill"] == "Pandas"
