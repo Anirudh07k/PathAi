@@ -4,17 +4,27 @@ import re
 from pydantic import BaseModel, Field
 
 from app.services.pathway import analyze
-from app.services.semantic_matcher import SemanticSkillMatcher
+from pathlib import Path
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
+from threading import Lock
+import logging
+import os
+
+DIST = Path(__file__).resolve().parents[1] / 'frontend' / 'dist'
+MODEL_LOCK = Lock()
+logger = logging.getLogger(__name__)
 
 app = FastAPI(
     title="PathAI",
     description="AI-powered academic and career pathway assistant",
-    version="0.3.0",
+    version="1.0.0",
 )
 
-# The model is loaded once when the application module starts.
+# Load the model only when semantic matching is requested.
 @lru_cache(maxsize=1)
 def get_matcher():
+    from app.services.semantic_matcher import SemanticSkillMatcher
     return SemanticSkillMatcher()
 
 
@@ -48,12 +58,15 @@ SKILL_DATABASE = {
 
 @app.get("/")
 def root():
+    if (DIST / "index.html").is_file():
+        return FileResponse(DIST / "index.html")
     return {
         "message": "PathAI AI engine is running",
-        "version": "0.3.0",
+        "version": "1.0.0",
     }
 
 
+@app.get("/api/health")
 @app.get("/health")
 def health():
     return {"status": "ok"}
@@ -102,14 +115,23 @@ def extract_skills(text):
         for alias, skill in ALIASES.items():
             if re.search(r"(?<!\w)" + re.escape(alias) + r"(?!\w)", line, re.I):
                 evidence.setdefault(skill, {"skill": skill, "method": "alias", "evidence": line[:300]})
-    # Semantic suggestions are candidates, not verified requirements.
-    for chunk in [text[i:i+600] for i in range(0, len(text), 600)]:
-        if chunk.strip():
-            for match in get_matcher().match_skills(chunk, SKILL_DATABASE, threshold=0.55):
-                evidence.setdefault(match["skill"], {**match, "method": "semantic", "evidence": chunk[:300]})
-    return sorted(evidence.values(), key=lambda item: item["skill"])
+    return evidence
 
 
+def semantic_suggestions(text, evidence):
+    # Preserve exact matches and treat semantic matches as review candidates.
+    for chunk in re.findall(r"[^\n;.!?]+", text):
+        for start in range(0, len(chunk), 500):
+            passage = chunk[start:start+500].strip()
+            if not passage:
+                continue
+            for match in get_matcher().match_skills(passage, SKILL_DATABASE, threshold=0.55):
+                current = evidence.get(match["skill"])
+                if current is None or (current["method"] == "semantic" and match["confidence"] > current["confidence"]):
+                    evidence[match["skill"]] = {**match, "method": "semantic", "evidence": passage}
+
+
+@app.post("/api/extract-pdf")
 @app.post("/extract-pdf")
 async def extract_pdf(file: UploadFile = File(...)):
     import pymupdf
@@ -135,10 +157,30 @@ class Documents(BaseModel):
     job_description: str = Field(max_length=30000)
 
 
+@app.post("/api/extract-skills")
 @app.post("/extract-skills")
 def extract_documents(data: Documents):
-    return {"curriculum": extract_skills(data.syllabus),
-            "job": extract_skills(data.job_description)}
+    curriculum = extract_skills(data.syllabus)
+    job = extract_skills(data.job_description)
+    mode = "alias"
+    warning = None
+    if os.getenv("PATHAI_DISABLE_SEMANTIC") == "1":
+        warning = "Semantic matching is disabled; exact aliases only."
+    else:
+        try:
+            with MODEL_LOCK:
+                # Use temporary copies so fallback never mixes partial results.
+                a, b = dict(curriculum), dict(job)
+                semantic_suggestions(data.syllabus, a)
+                semantic_suggestions(data.job_description, b)
+                curriculum, job = a, b
+            mode = "hybrid"
+        except Exception:
+            logger.exception("Semantic model unavailable")
+            warning = "AI model unavailable; exact aliases only. Review manually."
+    return {"curriculum": sorted(curriculum.values(), key=lambda x: x["skill"]),
+            "job": sorted(job.values(), key=lambda x: x["skill"]),
+            "mode": mode, "warning": warning}
 
 
 class PlanningRequest(BaseModel):
@@ -149,6 +191,7 @@ class PlanningRequest(BaseModel):
     hours_per_day: float = Field(gt=0, le=24)
 
 
+@app.post("/api/plan")
 @app.post("/plan")
 def generate_plan(data: PlanningRequest):
     curriculum, a = normalize_exact(data.curriculum_skills)
@@ -161,3 +204,8 @@ def generate_plan(data: PlanningRequest):
             "personal_gaps": sorted(set(required) - set(known)),
             "plan": plan(required, known, budget),
             **compare_roles(known, budget)}
+
+
+# Serve the production Vite build from the same origin as the API.
+if (DIST / "assets").is_dir():
+    app.mount("/assets", StaticFiles(directory=DIST / "assets"), name="assets")
