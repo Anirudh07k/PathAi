@@ -4,6 +4,9 @@ PathAI connects a student's curriculum with industry requirements and produces a
 
 ## What it does
 
+- Career goal mode: choose a career, enter existing skills or describe projects for AI-assisted matching, and generate a pathway without documents.
+- Industry sample analysis: paste up to ten job descriptions, separated by a line containing three hyphens. Count supported skill mentions per distinct posting. Results are user-provided sample evidence, not live or representative labour-market data.
+
 - Upload text-based syllabus and job-description PDFs or paste text.
 - Extract candidate skills using exact aliases and the pretrained all-MiniLM-L6-v2 Sentence Transformer with cosine similarity.
 - Show supporting passages and require the student to review and correct the candidates.
@@ -72,6 +75,9 @@ Render setup reference: https://render.com/docs/docker and https://render.com/do
 No API keys or database are required. The app does not persist uploaded documents; use non-sensitive test documents. A public demo has no authentication or rate limiting and is not intended for unrestricted production traffic.
 
 ## API
+
+- POST /api/profile-skills: extract candidate skills from a free-text student profile
+- POST /api/market-insights: count skill mentions across up to 10 supplied job descriptions
 
 - GET /api/catalog: categorized skills and curated career requirement templates
 

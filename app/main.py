@@ -43,7 +43,7 @@ SKILL_DATABASE = {s["name"]: s["description"] for s in SKILLS}
 @app.get("/api/catalog")
 @app.get("/catalog")
 def catalog():
-    return {"skills": [{"name": s["name"], "category": s["category"], "hours": s["hours"]} for s in SKILLS],
+    return {"skills": [{"name": s["name"], "category": s["category"], "hours": s["hours"], "description": s["description"]} for s in SKILLS],
             "roles": [{"name": name, "skills": info["skills"]} for name, info in ROLES.items()]}
 
 
@@ -195,6 +195,38 @@ def generate_plan(data: PlanningRequest):
             "personal_gaps": sorted(set(required) - set(known)),
             "plan": plan(required, known, budget),
             **compare_roles(known, budget)}
+
+
+class ProfileSkillsRequest(BaseModel):
+    text: str = Field(min_length=1, max_length=5000)
+
+
+@app.post("/api/profile-skills")
+@app.post("/profile-skills")
+def profile_skills(data: ProfileSkillsRequest):
+    result = extract_documents(Documents(syllabus=data.text, job_description=""))
+    return {"skills": result["curriculum"], "mode": result["mode"], "warning": result["warning"]}
+
+
+class MarketSample(BaseModel):
+    descriptions: list[str] = Field(min_length=1, max_length=10)
+
+
+@app.post("/api/market-insights")
+@app.post("/market-insights")
+def market_insights(data: MarketSample):
+    from collections import Counter
+    from datetime import datetime, timezone
+    samples = list(dict.fromkeys(" ".join(text.split()) for text in data.descriptions if text.strip()))
+    if not samples or any(len(text) > 10000 for text in samples):
+        raise HTTPException(400, "Provide 1–10 nonempty descriptions, at most 10,000 characters each.")
+    counts = Counter()
+    for text in samples:
+        counts.update(extract_skills(text).keys())
+    return {"sample_size": len(samples), "analyzed_at": datetime.now(timezone.utc).isoformat(),
+            "source": "user-provided job descriptions; dates and authenticity not independently verified",
+            "skills": [{"skill": name, "count": count, "percent": round(100 * count / len(samples))}
+                       for name, count in sorted(counts.items(), key=lambda pair: (-pair[1], pair[0]))]}
 
 
 # Serve the production Vite build from the same origin as the API.

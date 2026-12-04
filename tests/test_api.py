@@ -58,3 +58,19 @@ def test_new_aliases(monkeypatch):
     monkeypatch.setenv("PATHAI_DISABLE_SEMANTIC", "1")
     data = client.post("/api/extract-skills",json={"syllabus":"HTML; CSS; Javascript","job_description":"ReactJS; PostgreSQL; Kubernetes; AWS"}).json()
     assert {"React","PostgreSQL","Kubernetes","AWS"} <= {s["skill"] for s in data["job"]}
+
+def test_profile_skill_candidates(monkeypatch):
+    monkeypatch.setenv("PATHAI_DISABLE_SEMANTIC", "1")
+    data = client.post("/api/profile-skills",json={"text":"Python; SQL"}).json()
+    assert {s["skill"] for s in data["skills"]} == {"Python","SQL"}
+
+def test_market_sample():
+    response = client.post("/api/market-insights",json={"descriptions":["Python; SQL","Python; Docker","Python; SQL"]})
+    assert response.status_code == 200
+    data = response.json()
+    assert data["sample_size"] == 2
+    counts = {s["skill"]:s["count"] for s in data["skills"]}
+    assert counts == {"Python":2,"SQL":1,"Docker":1}
+
+def test_market_empty():
+    assert client.post("/api/market-insights",json={"descriptions":[" "]}).status_code == 400
