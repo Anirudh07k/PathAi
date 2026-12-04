@@ -1,0 +1,49 @@
+import pymupdf
+from fastapi.testclient import TestClient
+from app import main
+
+client = TestClient(main.app)
+
+def test_health():
+    assert client.get("/health").json() == {"status": "ok"}
+
+def test_extract_aliases(monkeypatch):
+    monkeypatch.setenv("PATHAI_DISABLE_SEMANTIC", "1")
+    data = client.post("/api/extract-skills", json={"syllabus":"Python; SQL", "job_description":"Python; Pandas"}).json()
+    assert data["mode"] == "alias"
+    assert {s["skill"] for s in data["curriculum"]} == {"Python", "SQL"}
+    assert {s["skill"] for s in data["job"]} == {"Python", "Pandas"}
+
+def test_semantic_candidates(monkeypatch):
+    monkeypatch.delenv("PATHAI_DISABLE_SEMANTIC", raising=False)
+    class MockMatcher:
+        def match_skills(self, text, database, threshold):
+            return [{"skill":"SQL","confidence":0.8}]
+    monkeypatch.setattr(main, "get_matcher", lambda: MockMatcher())
+    data = client.post("/api/extract-skills", json={"syllabus":"Python", "job_description":"relational queries"}).json()
+    assert data["mode"] == "hybrid"
+    assert data["job"][0]["method"] == "semantic"
+
+def test_pdf():
+    with pymupdf.open() as doc:
+        doc.new_page().insert_text((72,72), "Python and SQL")
+        raw = doc.tobytes()
+    response = client.post("/api/extract-pdf", files={"file":("syllabus.pdf",raw,"application/pdf")})
+    assert response.status_code == 200
+    assert "Python and SQL" in response.json()["text"]
+
+def test_bad_pdf():
+    assert client.post("/api/extract-pdf", files={"file":("bad.pdf",b"not a PDF","application/pdf")}).status_code == 400
+
+def test_plan():
+    response = client.post("/api/plan",json={"curriculum_skills":["Python"],"required_skills":["Pandas"],"known_skills":["Python"],"days":5,"hours_per_day":5})
+    assert response.status_code == 200
+    data = response.json()
+    assert data["curriculum_gaps"] == ["Pandas"]
+    assert data["personal_gaps"] == ["Pandas"]
+    assert data["plan"]["planned_hours"] == 25
+    assert [x["skill"] for x in data["plan"]["scheduled"]] == ["NumPy","Pandas"]
+    assert len(data["careers"]) == 5
+
+def test_invalid_budget():
+    assert client.post("/api/plan",json={"required_skills":["Python"],"days":0,"hours_per_day":3}).status_code == 422
