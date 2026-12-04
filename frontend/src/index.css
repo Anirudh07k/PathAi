@@ -1151,3 +1151,22 @@ a {
     transition-duration:.01ms!important;
   }
 }
+
+/* Document-driven studio */
+.path-workspace{display:grid;gap:24px;max-width:1140px;margin:0 auto 64px;padding:0 24px}
+.path-form{display:grid;gap:16px;min-width:0}
+.path-form h2{margin:16px 0 0;font-size:1.4rem}
+.path-form p,.result-card p{line-height:1.55;overflow-wrap:anywhere}
+.path-form textarea{width:100%;min-height:130px;resize:vertical;padding:14px;border:1px solid #d8e0e8;border-radius:12px;background:#fff}
+.path-form input[type=number]{width:100px;padding:8px;border:1px solid #d8e0e8;border-radius:8px}
+.path-form input[type=file]{display:block;max-width:100%;margin:8px 0}
+.path-form .field{border-top:1px solid #e7ebf1;padding-top:16px}
+.path-form .field p{font-size:.85rem;color:#536174;background:#f6f8fa;padding:8px 12px;border-radius:8px}
+.path-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}
+.path-metrics>div{background:#eff8f4;padding:16px;border-radius:12px}
+.path-metrics strong{display:block;font-size:1.6rem;margin-top:6px}
+.path-metrics small{color:#536174}
+.result-card progress{width:100%;accent-color:#247a5b}
+.path-steps li{padding:12px;border-bottom:1px solid #e8ebf1;line-height:1.5}
+@media(max-width:600px){.path-workspace{padding:0 12px}.path-metrics{grid-template-columns:1fr}.topbar{height:auto;padding:20px;gap:12px}.topbar>span{font-size:12px}.hero{min-height:0;display:block}}
+@media print{.topbar,.hero,.path-form,button{display:none!important}.path-workspace{display:block;margin:0;padding:0}.result-card{border:none;box-shadow:none}body{background:white}}
