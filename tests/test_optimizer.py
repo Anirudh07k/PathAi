@@ -20,5 +20,19 @@ def test_zero_budget():
 
 def test_comparison():
     result = compare_roles(["Python"], 40)
-    assert len(result["careers"]) == 5
+    assert len(result["careers"]) == 22
     assert all(r["planned_hours"] <= 40 for r in result["careers"])
+
+def test_large_catalog_budget_and_prerequisites():
+    from app.services.optimizer import PARENTS
+    result = plan(list(PARENTS), [], 100)
+    assert result["planning_method"] == "greedy"
+    assert result["planned_hours"] <= 100
+    known = set()
+    for item in result["scheduled"]:
+        assert set(item["prerequisites"]) <= known
+        known.add(item["skill"])
+
+def test_entire_catalog_is_acyclic():
+    from app.services.optimizer import PARENTS, order_skills
+    assert len(order_skills(PARENTS, [])) == 81

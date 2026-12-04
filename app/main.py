@@ -35,25 +35,16 @@ class StudentProfile(BaseModel):
     target_role: str
 
 
-SKILL_DATABASE = {
-    "Python": "Python programming, writing scripts and software",
-    "Programming Fundamentals": "programming logic, variables, loops and coding basics",
-    "Data Structures": "data structures, algorithms, lists, trees and hash maps",
-    "Git": "Git version control, commits, branches and source control",
-    "SQL": "SQL queries and relational database management",
-    "NumPy": "numerical computing, arrays and vectorized operations in Python",
-    "Pandas": "data manipulation, tabular datasets and data analysis in Python",
-    "Statistics": "statistical analysis, distributions and descriptive statistics",
-    "Probability": "probability theory and probabilistic reasoning",
-    "Mathematics": "mathematical foundations, algebra and calculus",
-    "Machine Learning": "machine learning algorithms, predictive models and model evaluation",
-    "Deep Learning": "deep neural networks and deep learning methods",
-    "Computer Vision": "image processing and computer vision systems",
-    "Natural Language Processing": "text analysis and natural language processing",
-    "Data Visualization": "charts, plots and visual presentation of data",
-    "Docker": "Docker containers and application containerization",
-    "APIs": "API development, REST endpoints and API integration",
-}
+from app.services.pathway import SKILLS, ROLES
+
+SKILL_DATABASE = {s["name"]: s["description"] for s in SKILLS}
+
+
+@app.get("/api/catalog")
+@app.get("/catalog")
+def catalog():
+    return {"skills": [{"name": s["name"], "category": s["category"], "hours": s["hours"]} for s in SKILLS],
+            "roles": [{"name": name, "skills": info["skills"]} for name, info in ROLES.items()]}
 
 
 @app.get("/")

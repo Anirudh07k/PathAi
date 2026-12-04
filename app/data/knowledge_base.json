@@ -6,16 +6,22 @@
         "python programming",
         "python coding"
       ],
-      "prerequisites": []
+      "prerequisites": [],
+      "hours": 20,
+      "category": "Foundations",
+      "description": "Python programming, writing scripts and software"
     },
     {
       "name": "Programming Fundamentals",
       "aliases": [
-        "programming",
         "programming basics",
-        "coding fundamentals"
+        "coding fundamentals",
+        "coding basics"
       ],
-      "prerequisites": []
+      "prerequisites": [],
+      "hours": 12,
+      "category": "Foundations",
+      "description": "programming logic, variables, loops and coding basics"
     },
     {
       "name": "Data Structures",
@@ -26,7 +32,10 @@
       ],
       "prerequisites": [
         "Programming Fundamentals"
-      ]
+      ],
+      "hours": 30,
+      "category": "Foundations",
+      "description": "data structures, algorithms, lists, trees and hash maps"
     },
     {
       "name": "Git",
@@ -36,7 +45,10 @@
       ],
       "prerequisites": [
         "Programming Fundamentals"
-      ]
+      ],
+      "hours": 8,
+      "category": "Foundations",
+      "description": "Git version control, commits, branches and source control"
     },
     {
       "name": "SQL",
@@ -44,7 +56,10 @@
         "database sql",
         "structured query language"
       ],
-      "prerequisites": []
+      "prerequisites": [],
+      "hours": 20,
+      "category": "Data & analytics",
+      "description": "SQL queries and relational database management"
     },
     {
       "name": "NumPy",
@@ -54,7 +69,10 @@
       ],
       "prerequisites": [
         "Python"
-      ]
+      ],
+      "hours": 10,
+      "category": "Data & analytics",
+      "description": "numerical computing, arrays and vectorized operations in Python"
     },
     {
       "name": "Pandas",
@@ -65,7 +83,10 @@
       "prerequisites": [
         "Python",
         "NumPy"
-      ]
+      ],
+      "hours": 15,
+      "category": "Data & analytics",
+      "description": "data manipulation, tabular datasets and data analysis in Python"
     },
     {
       "name": "Statistics",
@@ -75,7 +96,10 @@
       ],
       "prerequisites": [
         "Mathematics"
-      ]
+      ],
+      "hours": 20,
+      "category": "Foundations",
+      "description": "statistical analysis, distributions and descriptive statistics"
     },
     {
       "name": "Probability",
@@ -85,7 +109,10 @@
       ],
       "prerequisites": [
         "Mathematics"
-      ]
+      ],
+      "hours": 15,
+      "category": "Foundations",
+      "description": "probability theory and probabilistic reasoning"
     },
     {
       "name": "Mathematics",
@@ -93,7 +120,10 @@
         "math",
         "mathematical foundations"
       ],
-      "prerequisites": []
+      "prerequisites": [],
+      "hours": 25,
+      "category": "Foundations",
+      "description": "mathematical foundations, algebra and calculus"
     },
     {
       "name": "Machine Learning",
@@ -107,7 +137,10 @@
         "Probability",
         "NumPy",
         "Pandas"
-      ]
+      ],
+      "hours": 60,
+      "category": "AI & machine learning",
+      "description": "machine learning algorithms, predictive models and model evaluation"
     },
     {
       "name": "Deep Learning",
@@ -117,7 +150,10 @@
       ],
       "prerequisites": [
         "Machine Learning"
-      ]
+      ],
+      "hours": 60,
+      "category": "AI & machine learning",
+      "description": "deep neural networks and deep learning methods"
     },
     {
       "name": "Computer Vision",
@@ -129,7 +165,10 @@
         "Python",
         "NumPy",
         "Machine Learning"
-      ]
+      ],
+      "hours": 40,
+      "category": "AI & machine learning",
+      "description": "image processing and computer vision systems"
     },
     {
       "name": "Natural Language Processing",
@@ -141,7 +180,10 @@
       "prerequisites": [
         "Python",
         "Machine Learning"
-      ]
+      ],
+      "hours": 40,
+      "category": "AI & machine learning",
+      "description": "text analysis and natural language processing"
     },
     {
       "name": "Data Visualization",
@@ -151,7 +193,10 @@
       ],
       "prerequisites": [
         "Pandas"
-      ]
+      ],
+      "hours": 15,
+      "category": "Data & analytics",
+      "description": "charts, plots and visual presentation of data"
     },
     {
       "name": "Docker",
@@ -159,18 +204,878 @@
         "containerization",
         "docker containers"
       ],
-      "prerequisites": []
+      "prerequisites": [],
+      "hours": 12,
+      "category": "Cloud & development",
+      "description": "Docker containers and application containerization"
     },
     {
       "name": "APIs",
       "aliases": [
         "api development",
         "rest api",
-        "api integration"
+        "api integration",
+        "api",
+        "restful api",
+        "rest apis"
       ],
       "prerequisites": [
         "Programming Fundamentals"
-      ]
+      ],
+      "hours": 20,
+      "category": "Cloud & development",
+      "description": "API development, REST endpoints and API integration"
+    },
+    {
+      "name": "Java",
+      "category": "Foundations",
+      "hours": 30,
+      "aliases": [
+        "java programming",
+        "java se"
+      ],
+      "prerequisites": [
+        "Programming Fundamentals"
+      ],
+      "description": "Java language, classes and object-oriented application development"
+    },
+    {
+      "name": "C++",
+      "category": "Foundations",
+      "hours": 30,
+      "aliases": [
+        "cpp",
+        "c plus plus"
+      ],
+      "prerequisites": [
+        "Programming Fundamentals"
+      ],
+      "description": "C++ programming, pointers and standard library"
+    },
+    {
+      "name": "C Programming",
+      "category": "Foundations",
+      "hours": 24,
+      "aliases": [
+        "c language",
+        "programming in c"
+      ],
+      "prerequisites": [
+        "Programming Fundamentals"
+      ],
+      "description": "C language, memory, pointers and procedural programming"
+    },
+    {
+      "name": "Object-Oriented Programming",
+      "category": "Foundations",
+      "hours": 18,
+      "aliases": [
+        "oop",
+        "object oriented programming"
+      ],
+      "prerequisites": [
+        "Programming Fundamentals"
+      ],
+      "description": "Classes, objects, inheritance and polymorphism"
+    },
+    {
+      "name": "Algorithms",
+      "category": "Foundations",
+      "hours": 30,
+      "aliases": [
+        "algorithm design",
+        "algorithm analysis"
+      ],
+      "prerequisites": [
+        "Data Structures"
+      ],
+      "description": "Sorting, searching, graph algorithms and complexity"
+    },
+    {
+      "name": "Operating Systems",
+      "category": "Foundations",
+      "hours": 24,
+      "aliases": [
+        "os concepts",
+        "operating system"
+      ],
+      "prerequisites": [
+        "Programming Fundamentals"
+      ],
+      "description": "Processes, threads, scheduling and virtual memory"
+    },
+    {
+      "name": "Linux",
+      "category": "Foundations",
+      "hours": 20,
+      "aliases": [
+        "linux administration",
+        "linux command line",
+        "ubuntu"
+      ],
+      "prerequisites": [
+        "Operating Systems"
+      ],
+      "description": "Linux shell, permissions and system administration"
+    },
+    {
+      "name": "Computer Networks",
+      "category": "Foundations",
+      "hours": 24,
+      "aliases": [
+        "networking fundamentals",
+        "tcp/ip",
+        "computer networking"
+      ],
+      "prerequisites": [],
+      "description": "Network protocols, addressing, routing and communication"
+    },
+    {
+      "name": "Software Engineering",
+      "category": "Foundations",
+      "hours": 18,
+      "aliases": [
+        "software design",
+        "sdlc"
+      ],
+      "prerequisites": [
+        "Programming Fundamentals"
+      ],
+      "description": "Software development lifecycle and design principles"
+    },
+    {
+      "name": "HTML",
+      "category": "Web & mobile",
+      "hours": 10,
+      "aliases": [
+        "html5",
+        "hypertext markup language"
+      ],
+      "prerequisites": [],
+      "description": "Semantic web page markup and structure"
+    },
+    {
+      "name": "CSS",
+      "category": "Web & mobile",
+      "hours": 15,
+      "aliases": [
+        "css3",
+        "cascading style sheets"
+      ],
+      "prerequisites": [
+        "HTML"
+      ],
+      "description": "Responsive layouts, styles and visual presentation"
+    },
+    {
+      "name": "JavaScript",
+      "category": "Web & mobile",
+      "hours": 30,
+      "aliases": [
+        "javascript programming",
+        "ecmascript"
+      ],
+      "prerequisites": [
+        "Programming Fundamentals"
+      ],
+      "description": "Browser scripting, asynchronous functions and JavaScript"
+    },
+    {
+      "name": "TypeScript",
+      "category": "Web & mobile",
+      "hours": 18,
+      "aliases": [
+        "typed javascript"
+      ],
+      "prerequisites": [
+        "JavaScript"
+      ],
+      "description": "Typed JavaScript and interfaces"
+    },
+    {
+      "name": "React",
+      "category": "Web & mobile",
+      "hours": 30,
+      "aliases": [
+        "react.js",
+        "reactjs",
+        "react js"
+      ],
+      "prerequisites": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "description": "Component-based frontend interfaces and hooks"
+    },
+    {
+      "name": "Node.js",
+      "category": "Web & mobile",
+      "hours": 25,
+      "aliases": [
+        "nodejs",
+        "node js"
+      ],
+      "prerequisites": [
+        "JavaScript"
+      ],
+      "description": "Server-side JavaScript runtime"
+    },
+    {
+      "name": "Express.js",
+      "category": "Web & mobile",
+      "hours": 18,
+      "aliases": [
+        "expressjs",
+        "express js"
+      ],
+      "prerequisites": [
+        "Node.js",
+        "APIs"
+      ],
+      "description": "Node HTTP routes and middleware"
+    },
+    {
+      "name": "FastAPI",
+      "category": "Web & mobile",
+      "hours": 18,
+      "aliases": [
+        "fast api"
+      ],
+      "prerequisites": [
+        "Python",
+        "APIs"
+      ],
+      "description": "Python API routes and request validation"
+    },
+    {
+      "name": "Django",
+      "category": "Web & mobile",
+      "hours": 25,
+      "aliases": [
+        "django framework"
+      ],
+      "prerequisites": [
+        "Python",
+        "APIs"
+      ],
+      "description": "Python web applications and ORM"
+    },
+    {
+      "name": "Spring Boot",
+      "category": "Web & mobile",
+      "hours": 30,
+      "aliases": [
+        "springboot",
+        "spring framework"
+      ],
+      "prerequisites": [
+        "Java",
+        "Object-Oriented Programming",
+        "APIs"
+      ],
+      "description": "Java backend services using Spring"
+    },
+    {
+      "name": "Android Development",
+      "category": "Web & mobile",
+      "hours": 40,
+      "aliases": [
+        "android studio",
+        "android app development"
+      ],
+      "prerequisites": [
+        "Java",
+        "Object-Oriented Programming"
+      ],
+      "description": "Native Android mobile application development"
+    },
+    {
+      "name": "Kotlin",
+      "category": "Web & mobile",
+      "hours": 25,
+      "aliases": [
+        "kotlin programming"
+      ],
+      "prerequisites": [
+        "Programming Fundamentals"
+      ],
+      "description": "Kotlin language and mobile development"
+    },
+    {
+      "name": "Flutter",
+      "category": "Web & mobile",
+      "hours": 35,
+      "aliases": [
+        "flutter sdk"
+      ],
+      "prerequisites": [
+        "Programming Fundamentals"
+      ],
+      "description": "Cross-platform mobile UI development"
+    },
+    {
+      "name": "UI/UX Design",
+      "category": "Web & mobile",
+      "hours": 24,
+      "aliases": [
+        "user experience design",
+        "user interface design",
+        "ux design",
+        "ui design"
+      ],
+      "prerequisites": [],
+      "description": "User research, interaction design and accessibility"
+    },
+    {
+      "name": "Figma",
+      "category": "Web & mobile",
+      "hours": 15,
+      "aliases": [
+        "figma design",
+        "figma prototyping"
+      ],
+      "prerequisites": [
+        "UI/UX Design"
+      ],
+      "description": "Interface mockups and interactive prototypes"
+    },
+    {
+      "name": "Database Management",
+      "category": "Data & analytics",
+      "hours": 22,
+      "aliases": [
+        "dbms",
+        "relational databases",
+        "database design"
+      ],
+      "prerequisites": [
+        "SQL"
+      ],
+      "description": "Relational schema design, normalization and transactions"
+    },
+    {
+      "name": "PostgreSQL",
+      "category": "Data & analytics",
+      "hours": 18,
+      "aliases": [
+        "postgres",
+        "postgres sql"
+      ],
+      "prerequisites": [
+        "SQL"
+      ],
+      "description": "Relational database administration and queries"
+    },
+    {
+      "name": "MySQL",
+      "category": "Data & analytics",
+      "hours": 18,
+      "aliases": [
+        "mysql database"
+      ],
+      "prerequisites": [
+        "SQL"
+      ],
+      "description": "MySQL relational queries and indexes"
+    },
+    {
+      "name": "MongoDB",
+      "category": "Data & analytics",
+      "hours": 20,
+      "aliases": [
+        "mongo db",
+        "nosql databases"
+      ],
+      "prerequisites": [
+        "Programming Fundamentals"
+      ],
+      "description": "Document-oriented NoSQL databases"
+    },
+    {
+      "name": "Excel",
+      "category": "Data & analytics",
+      "hours": 18,
+      "aliases": [
+        "microsoft excel",
+        "spreadsheets"
+      ],
+      "prerequisites": [],
+      "description": "Spreadsheet formulas, pivot tables and reporting"
+    },
+    {
+      "name": "Power BI",
+      "category": "Data & analytics",
+      "hours": 25,
+      "aliases": [
+        "powerbi",
+        "power bi desktop"
+      ],
+      "prerequisites": [
+        "Data Visualization"
+      ],
+      "description": "Business intelligence dashboards and data modeling"
+    },
+    {
+      "name": "Tableau",
+      "category": "Data & analytics",
+      "hours": 24,
+      "aliases": [
+        "tableau desktop"
+      ],
+      "prerequisites": [
+        "Data Visualization"
+      ],
+      "description": "Visual analytics and interactive dashboards"
+    },
+    {
+      "name": "Data Cleaning",
+      "category": "Data & analytics",
+      "hours": 18,
+      "aliases": [
+        "data preprocessing",
+        "data wrangling"
+      ],
+      "prerequisites": [
+        "Pandas"
+      ],
+      "description": "Missing values, duplicates and data preparation"
+    },
+    {
+      "name": "ETL",
+      "category": "Data & analytics",
+      "hours": 28,
+      "aliases": [
+        "extract transform load",
+        "data pipelines"
+      ],
+      "prerequisites": [
+        "SQL",
+        "Python"
+      ],
+      "description": "Data ingestion, transformation and loading"
+    },
+    {
+      "name": "Apache Spark",
+      "category": "Data & analytics",
+      "hours": 35,
+      "aliases": [
+        "pyspark",
+        "spark sql"
+      ],
+      "prerequisites": [
+        "Python",
+        "SQL"
+      ],
+      "description": "Distributed data processing and analytics"
+    },
+    {
+      "name": "Apache Airflow",
+      "category": "Data & analytics",
+      "hours": 25,
+      "aliases": [
+        "airflow",
+        "workflow orchestration"
+      ],
+      "prerequisites": [
+        "Python",
+        "ETL"
+      ],
+      "description": "Scheduling and orchestrating data pipelines"
+    },
+    {
+      "name": "Scikit-learn",
+      "category": "AI & machine learning",
+      "hours": 25,
+      "aliases": [
+        "sklearn",
+        "scikit learn"
+      ],
+      "prerequisites": [
+        "Machine Learning"
+      ],
+      "description": "Machine learning estimators, preprocessing and pipelines"
+    },
+    {
+      "name": "Model Evaluation",
+      "category": "AI & machine learning",
+      "hours": 18,
+      "aliases": [
+        "cross validation",
+        "model metrics",
+        "hyperparameter tuning"
+      ],
+      "prerequisites": [
+        "Machine Learning"
+      ],
+      "description": "Validation, metrics and model selection"
+    },
+    {
+      "name": "PyTorch",
+      "category": "AI & machine learning",
+      "hours": 30,
+      "aliases": [
+        "torch",
+        "pytorch framework"
+      ],
+      "prerequisites": [
+        "Deep Learning"
+      ],
+      "description": "Tensor computation and neural network training"
+    },
+    {
+      "name": "TensorFlow",
+      "category": "AI & machine learning",
+      "hours": 30,
+      "aliases": [
+        "tensorflow framework",
+        "keras"
+      ],
+      "prerequisites": [
+        "Deep Learning"
+      ],
+      "description": "Neural network modeling and training"
+    },
+    {
+      "name": "OpenCV",
+      "category": "AI & machine learning",
+      "hours": 22,
+      "aliases": [
+        "open cv",
+        "opencv python"
+      ],
+      "prerequisites": [
+        "Computer Vision"
+      ],
+      "description": "Image processing and computer vision library"
+    },
+    {
+      "name": "Transformers",
+      "category": "AI & machine learning",
+      "hours": 32,
+      "aliases": [
+        "transformer models",
+        "attention mechanisms"
+      ],
+      "prerequisites": [
+        "Deep Learning",
+        "Natural Language Processing"
+      ],
+      "description": "Attention-based language model architectures"
+    },
+    {
+      "name": "Generative AI",
+      "category": "AI & machine learning",
+      "hours": 24,
+      "aliases": [
+        "genai",
+        "generative artificial intelligence",
+        "large language models",
+        "llms"
+      ],
+      "prerequisites": [
+        "Transformers"
+      ],
+      "description": "Generative models and language-model applications"
+    },
+    {
+      "name": "RAG",
+      "category": "AI & machine learning",
+      "hours": 24,
+      "aliases": [
+        "retrieval augmented generation",
+        "retrieval-augmented generation"
+      ],
+      "prerequisites": [
+        "Generative AI"
+      ],
+      "description": "Retrieval augmented generation and grounded document search"
+    },
+    {
+      "name": "MLOps",
+      "category": "AI & machine learning",
+      "hours": 30,
+      "aliases": [
+        "ml ops",
+        "machine learning operations"
+      ],
+      "prerequisites": [
+        "Machine Learning",
+        "Docker",
+        "CI/CD"
+      ],
+      "description": "Model deployment, monitoring and lifecycle management"
+    },
+    {
+      "name": "AWS",
+      "category": "Cloud & development",
+      "hours": 28,
+      "aliases": [
+        "amazon web services",
+        "aws cloud"
+      ],
+      "prerequisites": [
+        "Computer Networks",
+        "Linux"
+      ],
+      "description": "Cloud compute, storage and identity on AWS"
+    },
+    {
+      "name": "Azure",
+      "category": "Cloud & development",
+      "hours": 28,
+      "aliases": [
+        "microsoft azure",
+        "azure cloud"
+      ],
+      "prerequisites": [
+        "Computer Networks",
+        "Linux"
+      ],
+      "description": "Cloud computing services on Microsoft Azure"
+    },
+    {
+      "name": "Google Cloud",
+      "category": "Cloud & development",
+      "hours": 28,
+      "aliases": [
+        "gcp",
+        "google cloud platform"
+      ],
+      "prerequisites": [
+        "Computer Networks",
+        "Linux"
+      ],
+      "description": "Cloud compute and storage on Google Cloud"
+    },
+    {
+      "name": "Kubernetes",
+      "category": "Cloud & development",
+      "hours": 30,
+      "aliases": [
+        "k8s",
+        "kubernetes orchestration"
+      ],
+      "prerequisites": [
+        "Docker",
+        "Linux"
+      ],
+      "description": "Container orchestration, pods and deployments"
+    },
+    {
+      "name": "CI/CD",
+      "category": "Cloud & development",
+      "hours": 20,
+      "aliases": [
+        "continuous integration",
+        "continuous delivery",
+        "continuous deployment",
+        "github actions",
+        "jenkins"
+      ],
+      "prerequisites": [
+        "Git"
+      ],
+      "description": "Automated build, testing and release workflows"
+    },
+    {
+      "name": "Terraform",
+      "category": "Cloud & development",
+      "hours": 25,
+      "aliases": [
+        "infrastructure as code",
+        "hashicorp terraform"
+      ],
+      "prerequisites": [
+        "Linux",
+        "Computer Networks"
+      ],
+      "description": "Declarative infrastructure provisioning"
+    },
+    {
+      "name": "Bash",
+      "category": "Cloud & development",
+      "hours": 15,
+      "aliases": [
+        "shell scripting",
+        "bash scripting"
+      ],
+      "prerequisites": [
+        "Linux"
+      ],
+      "description": "Linux shell scripting and automation"
+    },
+    {
+      "name": "Software Testing",
+      "category": "Cloud & development",
+      "hours": 20,
+      "aliases": [
+        "unit testing",
+        "integration testing",
+        "pytest"
+      ],
+      "prerequisites": [
+        "Programming Fundamentals"
+      ],
+      "description": "Test design, test cases and regression testing"
+    },
+    {
+      "name": "Selenium",
+      "category": "Cloud & development",
+      "hours": 22,
+      "aliases": [
+        "selenium webdriver",
+        "browser automation"
+      ],
+      "prerequisites": [
+        "Software Testing",
+        "Python"
+      ],
+      "description": "Automated browser functional testing"
+    },
+    {
+      "name": "API Testing",
+      "category": "Cloud & development",
+      "hours": 14,
+      "aliases": [
+        "postman",
+        "rest api testing"
+      ],
+      "prerequisites": [
+        "APIs",
+        "Software Testing"
+      ],
+      "description": "HTTP endpoint testing and validation"
+    },
+    {
+      "name": "Cybersecurity Fundamentals",
+      "category": "Cybersecurity",
+      "hours": 24,
+      "aliases": [
+        "information security",
+        "cyber security",
+        "cybersecurity basics"
+      ],
+      "prerequisites": [],
+      "description": "Security principles, threats, confidentiality and integrity"
+    },
+    {
+      "name": "Network Security",
+      "category": "Cybersecurity",
+      "hours": 24,
+      "aliases": [
+        "firewalls",
+        "network defense"
+      ],
+      "prerequisites": [
+        "Computer Networks",
+        "Cybersecurity Fundamentals"
+      ],
+      "description": "Network protection, access control and monitoring"
+    },
+    {
+      "name": "Cryptography",
+      "category": "Cybersecurity",
+      "hours": 25,
+      "aliases": [
+        "encryption",
+        "cryptographic algorithms"
+      ],
+      "prerequisites": [
+        "Mathematics",
+        "Cybersecurity Fundamentals"
+      ],
+      "description": "Encryption, hashing and digital signatures"
+    },
+    {
+      "name": "Security Monitoring",
+      "category": "Cybersecurity",
+      "hours": 25,
+      "aliases": [
+        "siem",
+        "security information and event management",
+        "soc monitoring"
+      ],
+      "prerequisites": [
+        "Network Security",
+        "Linux"
+      ],
+      "description": "Security logs, alerts and incident triage"
+    },
+    {
+      "name": "Incident Response",
+      "category": "Cybersecurity",
+      "hours": 22,
+      "aliases": [
+        "incident handling",
+        "incident management"
+      ],
+      "prerequisites": [
+        "Security Monitoring"
+      ],
+      "description": "Security incident detection, containment and recovery"
+    },
+    {
+      "name": "Web Security",
+      "category": "Cybersecurity",
+      "hours": 24,
+      "aliases": [
+        "owasp",
+        "web application security"
+      ],
+      "prerequisites": [
+        "APIs",
+        "Cybersecurity Fundamentals"
+      ],
+      "description": "Secure web development, authentication and vulnerability prevention"
+    },
+    {
+      "name": "Identity and Access Management",
+      "category": "Cybersecurity",
+      "hours": 18,
+      "aliases": [
+        "iam",
+        "access management"
+      ],
+      "prerequisites": [
+        "Cybersecurity Fundamentals"
+      ],
+      "description": "Identity, roles and least-privilege access"
+    },
+    {
+      "name": "Communication",
+      "category": "Professional",
+      "hours": 12,
+      "aliases": [
+        "communication skills",
+        "verbal communication",
+        "written communication"
+      ],
+      "prerequisites": [],
+      "description": "Clear technical communication and documentation"
+    },
+    {
+      "name": "Project Management",
+      "category": "Professional",
+      "hours": 18,
+      "aliases": [
+        "agile",
+        "scrum",
+        "project planning"
+      ],
+      "prerequisites": [],
+      "description": "Planning, delivery and team coordination"
+    },
+    {
+      "name": "Problem Solving",
+      "category": "Professional",
+      "hours": 18,
+      "aliases": [
+        "problem-solving",
+        "analytical thinking"
+      ],
+      "prerequisites": [],
+      "description": "Structured reasoning and problem decomposition"
     }
   ],
   "subjects": [
@@ -190,6 +1095,7 @@
     {
       "name": "Database Management",
       "skills": [
+        "Database Management",
         "SQL"
       ]
     },
@@ -222,7 +1128,63 @@
     {
       "name": "Computer Networks",
       "skills": [
+        "Computer Networks"
+      ]
+    },
+    {
+      "name": "Operating Systems",
+      "skills": [
+        "Operating Systems"
+      ]
+    },
+    {
+      "name": "Web Development",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
         "APIs"
+      ]
+    },
+    {
+      "name": "Object Oriented Programming",
+      "skills": [
+        "Object-Oriented Programming"
+      ]
+    },
+    {
+      "name": "Software Engineering",
+      "skills": [
+        "Software Engineering",
+        "Software Testing"
+      ]
+    },
+    {
+      "name": "Cyber Security",
+      "skills": [
+        "Cybersecurity Fundamentals",
+        "Network Security"
+      ]
+    },
+    {
+      "name": "Cloud Computing",
+      "skills": [
+        "Computer Networks",
+        "Linux"
+      ]
+    },
+    {
+      "name": "Data Analytics",
+      "skills": [
+        "Statistics",
+        "SQL",
+        "Data Visualization"
+      ]
+    },
+    {
+      "name": "Mobile Application Development",
+      "skills": [
+        "Android Development"
       ]
     }
   ],
@@ -295,6 +1257,254 @@
         "SQL",
         "APIs",
         "Docker"
+      ]
+    },
+    "Frontend Developer": {
+      "aliases": [
+        "frontend engineer",
+        "front end developer"
+      ],
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Git",
+        "TypeScript",
+        "APIs"
+      ]
+    },
+    "Full Stack Developer": {
+      "aliases": [
+        "fullstack developer",
+        "full-stack engineer"
+      ],
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Node.js",
+        "Express.js",
+        "SQL",
+        "Git",
+        "APIs",
+        "Software Testing"
+      ]
+    },
+    "Software Engineer": {
+      "aliases": [
+        "software developer",
+        "application developer"
+      ],
+      "skills": [
+        "Programming Fundamentals",
+        "Data Structures",
+        "Algorithms",
+        "Object-Oriented Programming",
+        "Git",
+        "Software Engineering",
+        "Software Testing",
+        "Problem Solving"
+      ]
+    },
+    "Java Developer": {
+      "aliases": [
+        "java backend developer"
+      ],
+      "skills": [
+        "Java",
+        "Object-Oriented Programming",
+        "Spring Boot",
+        "SQL",
+        "Git",
+        "APIs",
+        "Software Testing"
+      ]
+    },
+    "Python Developer": {
+      "aliases": [
+        "python engineer"
+      ],
+      "skills": [
+        "Python",
+        "Object-Oriented Programming",
+        "Git",
+        "SQL",
+        "FastAPI",
+        "Software Testing"
+      ]
+    },
+    "Data Analyst": {
+      "aliases": [
+        "business data analyst"
+      ],
+      "skills": [
+        "SQL",
+        "Excel",
+        "Statistics",
+        "Pandas",
+        "Data Cleaning",
+        "Data Visualization",
+        "Power BI",
+        "Communication"
+      ]
+    },
+    "Business Intelligence Analyst": {
+      "aliases": [
+        "bi analyst",
+        "bi developer"
+      ],
+      "skills": [
+        "SQL",
+        "Excel",
+        "Data Visualization",
+        "Power BI",
+        "Tableau",
+        "Communication"
+      ]
+    },
+    "Data Engineer": {
+      "aliases": [
+        "data pipeline engineer"
+      ],
+      "skills": [
+        "Python",
+        "SQL",
+        "ETL",
+        "PostgreSQL",
+        "Apache Spark",
+        "Apache Airflow",
+        "Docker",
+        "Git"
+      ]
+    },
+    "AI Engineer": {
+      "aliases": [
+        "artificial intelligence engineer",
+        "generative ai engineer"
+      ],
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "Deep Learning",
+        "Transformers",
+        "Generative AI",
+        "RAG",
+        "APIs",
+        "Docker"
+      ]
+    },
+    "MLOps Engineer": {
+      "aliases": [
+        "ml operations engineer"
+      ],
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "MLOps",
+        "AWS"
+      ]
+    },
+    "DevOps Engineer": {
+      "aliases": [
+        "dev ops engineer"
+      ],
+      "skills": [
+        "Linux",
+        "Git",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Bash",
+        "Terraform",
+        "AWS"
+      ]
+    },
+    "Cloud Engineer": {
+      "aliases": [
+        "cloud developer",
+        "cloud infrastructure engineer"
+      ],
+      "skills": [
+        "Linux",
+        "Computer Networks",
+        "AWS",
+        "Docker",
+        "Terraform",
+        "Identity and Access Management"
+      ]
+    },
+    "Cybersecurity Analyst": {
+      "aliases": [
+        "security analyst",
+        "soc analyst"
+      ],
+      "skills": [
+        "Cybersecurity Fundamentals",
+        "Computer Networks",
+        "Linux",
+        "Network Security",
+        "Security Monitoring",
+        "Incident Response",
+        "Cryptography"
+      ]
+    },
+    "QA Engineer": {
+      "aliases": [
+        "quality assurance engineer",
+        "software tester"
+      ],
+      "skills": [
+        "Software Testing",
+        "API Testing",
+        "Selenium",
+        "Git",
+        "SQL"
+      ]
+    },
+    "Android Developer": {
+      "aliases": [
+        "android engineer",
+        "mobile android developer"
+      ],
+      "skills": [
+        "Java",
+        "Kotlin",
+        "Android Development",
+        "APIs",
+        "Git",
+        "Software Testing"
+      ]
+    },
+    "Mobile App Developer": {
+      "aliases": [
+        "mobile developer",
+        "flutter developer"
+      ],
+      "skills": [
+        "Flutter",
+        "APIs",
+        "Git",
+        "UI/UX Design",
+        "Software Testing"
+      ]
+    },
+    "UI/UX Designer": {
+      "aliases": [
+        "ux designer",
+        "ui designer",
+        "product designer"
+      ],
+      "skills": [
+        "UI/UX Design",
+        "Figma",
+        "HTML",
+        "CSS",
+        "Communication"
       ]
     }
   }

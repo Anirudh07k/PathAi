@@ -43,7 +43,18 @@ def test_plan():
     assert data["personal_gaps"] == ["Pandas"]
     assert data["plan"]["planned_hours"] == 25
     assert [x["skill"] for x in data["plan"]["scheduled"]] == ["NumPy","Pandas"]
-    assert len(data["careers"]) == 5
+    assert len(data["careers"]) == 22
 
 def test_invalid_budget():
     assert client.post("/api/plan",json={"required_skills":["Python"],"days":0,"hours_per_day":3}).status_code == 422
+
+def test_catalog():
+    data = client.get("/api/catalog").json()
+    assert len(data["skills"]) == 81
+    assert len(data["roles"]) == 22
+    assert any(r["name"] == "Cybersecurity Analyst" for r in data["roles"])
+
+def test_new_aliases(monkeypatch):
+    monkeypatch.setenv("PATHAI_DISABLE_SEMANTIC", "1")
+    data = client.post("/api/extract-skills",json={"syllabus":"HTML; CSS; Javascript","job_description":"ReactJS; PostgreSQL; Kubernetes; AWS"}).json()
+    assert {"React","PostgreSQL","Kubernetes","AWS"} <= {s["skill"] for s in data["job"]}
