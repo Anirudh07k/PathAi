@@ -1,0 +1,11 @@
+{
+  "note": "Synthetic demonstration only; replace with genuine syllabus and job description for evaluation.",
+  "syllabus": "Programming with Python; SQL; Mathematics; Statistics; Probability theory; Data Structures.",
+  "job_description": "Data scientist: Python, SQL, NumPy, Pandas, Statistics, Machine Learning, Data Visualization.",
+  "known_skills": [
+    "Python",
+    "SQL"
+  ],
+  "days": 30,
+  "hours_per_day": 3
+}
